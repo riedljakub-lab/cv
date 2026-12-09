@@ -175,11 +175,23 @@
   }
 
   function work(c) {
+    var nav =
+      '<nav class="work-nav" aria-label="' + esc(c.ui.sec.work) + '"><ol class="work-nav-list">' +
+      c.work
+        .map(function (w, i) {
+          return (
+            '<li><a href="#case-' + esc(w.id) + '"><span class="work-nav-n" aria-hidden="true">0' + (i + 1) + "</span>" +
+            '<span class="work-nav-label">' + esc(w.name) + "</span></a></li>"
+          );
+        })
+        .join("") +
+      "</ol></nav>";
     return (
       '<section id="work" class="section" aria-labelledby="work-h"><div class="wrap">' +
-      heading("work-h", c.ui.sec.work) +
+      heading("work-h", c.ui.sec.work, "h-band") +
+      '<div class="work-layout">' + nav +
       '<div class="projects">' + c.work.map(function (w) { return project(c, w); }).join("") + "</div>" +
-      "</div></section>"
+      "</div></div></section>"
     );
   }
 
@@ -339,6 +351,32 @@
     });
   }
 
+  /* project navigation: highlight the project currently in view */
+  var spy = null;
+  function initSpy() {
+    if (spy) { spy.disconnect(); spy = null; }
+    var links = [].slice.call(main.querySelectorAll(".work-nav a"));
+    if (!links.length || !("IntersectionObserver" in root)) return;
+    var projects = links.map(function (l) { return doc.getElementById(l.getAttribute("href").slice(1)); });
+    var inView = {};
+    function paint() {
+      var active = -1;
+      for (var i = 0; i < projects.length; i++) { if (inView[projects[i].id]) { active = i; break; } }
+      if (active < 0 && projects[0].getBoundingClientRect().top > root.innerHeight * 0.4) { /* above the first project: none active */ }
+      else if (active < 0) return; // between two projects: keep the current one
+      links.forEach(function (l, i) {
+        var on = i === active;
+        l.classList.toggle("is-active", on);
+        if (on) l.setAttribute("aria-current", "true"); else l.removeAttribute("aria-current");
+      });
+    }
+    spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { inView[e.target.id] = e.isIntersecting; });
+      paint();
+    }, { rootMargin: "-25% 0px -60% 0px" });
+    projects.forEach(function (p) { spy.observe(p); });
+  }
+
   function render(lang, opts) {
     var c = root.CONTENT[lang];
     currentLang = lang;
@@ -349,6 +387,7 @@
     } else {
       observeReveals();
     }
+    initSpy();
   }
 
   function switchLang(lang) {
