@@ -248,18 +248,6 @@ window.CONTENT = {
     ],
 
     how: {
-      chips: [
-        "User growth and retention",
-        "Product from idea to launch",
-        "Working with developers",
-        "Working with stakeholders",
-        "AI and prototyping",
-        "Data and analytics",
-        "CRM and lifecycle automation",
-        "Customer journey",
-        "Loyalty and partnerships",
-        "SEO"
-      ],
       text:
         "I start with the problem, not the feature. I write clear specs, decide by data, and I'm not afraid to say no to a request and explain why. I check every change with users and in the numbers."
     },
@@ -537,18 +525,6 @@ window.CONTENT = {
     ],
 
     how: {
-      chips: [
-        "Růst a retence uživatelů",
-        "Produkt od nápadu po provoz",
-        "Spolupráce s vývojem",
-        "Spolupráce se stakeholdery",
-        "AI a prototypování",
-        "Data a analytika",
-        "CRM a lifecycle automatizace",
-        "Zákaznická cesta",
-        "Věrnostní programy a partnerství",
-        "SEO"
-      ],
       text:
         "Začínám u problému, ne u funkce. Píšu jasná zadání, rozhoduji podle dat a nebojím se požadavek odmítnout a srozumitelně vysvětlit proč. Každou změnu ověřuji s uživateli i v číslech."
     },

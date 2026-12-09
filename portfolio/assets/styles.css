@@ -245,7 +245,8 @@ main:focus { outline: none; }
 
 /* ---------- hero: bento grid, one screen on desktop ---------- */
 
-.hero { padding: var(--s2) 0 var(--s4); }
+.hero { padding: var(--s4) 0 0; }
+.hero + .section { padding-top: var(--s4); }
 .bento { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 .tile { border-radius: 24px; padding: clamp(20px, 2.2vw, 36px); min-width: 0; }
 
@@ -281,7 +282,8 @@ main:focus { outline: none; }
 .tile-link:hover .tile-arrow { transform: translate(2px, -2px); }
 
 @media (min-width: 900px) {
-  .hero { padding: 12px 0; }
+  .hero { padding: var(--s6) 0 0; }
+  .hero + .section { padding-top: var(--s6); }
   .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   /* row 1: intro + photo, same height */
   .tile-intro { grid-column: 1 / span 8; grid-row: 1; }
@@ -295,7 +297,6 @@ main:focus { outline: none; }
 }
 @media (min-width: 900px) and (max-width: 1179px) {
   .tile-value { font-size: 0.9375rem; }
-}
 }
 
 /* ---------- selected work ---------- */
@@ -365,14 +366,6 @@ main:focus { outline: none; }
   .tl-body { padding-left: var(--s4); max-width: 46em; }
 }
 
-/* ---------- how I work ---------- */
-
-.chips { display: flex; flex-wrap: wrap; gap: 10px; }
-.chip {
-  background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
-  padding: 7px 14px; font-size: 0.9375rem; font-weight: 500; color: var(--ink-strong);
-}
-
 /* ---------- toolbox ---------- */
 
 .tools { display: grid; gap: 0; grid-template-columns: 1fr; border-top: 1px solid var(--line); }
@@ -386,51 +379,31 @@ main:focus { outline: none; }
   .tools { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* ---------- talks ---------- */
-
-.talks { display: grid; gap: 0; border-top: 1px solid var(--line); }
-.talk { display: grid; gap: 4px; padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
-.talk-date { margin: 0; padding-top: 4px; }
-.talk-title { font-family: var(--f-display); font-weight: 700; font-size: 1.3125rem; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 6px; }
-.talk-meta { color: var(--muted); margin-bottom: 6px; }
-.talk-meta strong { color: var(--ink); }
-.talk-link { font-weight: 500; font-size: 0.9375rem; }
-@media (min-width: 768px) {
-  .talk { grid-template-columns: 140px minmax(0, 1fr); gap: var(--s4); }
-}
-
 /* ---------- languages & interests ---------- */
 
 .plain { display: grid; gap: 6px; }
 .plain li { padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 .small-cols .h-section { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.875rem); margin-bottom: var(--s3); }
 
-/* ---------- contact ---------- */
+/* ---------- contact: on the page background ---------- */
 
 .contact { padding: var(--s12) 0 var(--s10); }
-.contact-card {
-  background: var(--ink-strong); color: #fff; border-radius: calc(var(--radius) + 8px);
-  padding: clamp(28px, 5vw, 64px);
-}
-.contact-card .h-display {
-  color: #fff; font-size: clamp(2.25rem, 1.5rem + 3.5vw, 3.75rem); margin-bottom: var(--s2);
-}
-.contact-card .h-section::before { background: var(--accent); width: 14px; height: 14px; }
-.contact-text { color: #dfe4ee; font-size: 1.1875rem; max-width: 34em; margin-bottom: var(--s5); }
+.contact-card { border-top: 1px solid var(--line); padding-top: var(--s8); }
+.contact-card .h-display { font-size: clamp(2.25rem, 1.5rem + 3.5vw, 3.75rem); margin-bottom: var(--s2); }
+.contact-text { font-size: 1.1875rem; max-width: 34em; margin-bottom: var(--s5); }
 .contact-list { display: grid; gap: var(--s3); }
-.contact-list .label { color: var(--on-navy-muted); margin-bottom: 6px; }
+.contact-list .label { margin-bottom: 6px; }
 .contact-list dd { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .contact-link {
-  color: #fff; font-family: var(--f-display); font-weight: 700; letter-spacing: -0.01em;
+  color: var(--ink-strong); font-family: var(--f-display); font-weight: 700; letter-spacing: -0.01em;
   font-size: clamp(1.25rem, 1rem + 1.4vw, 1.875rem); text-decoration-color: var(--accent);
   text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere;
 }
-.contact-link:hover { text-decoration-thickness: 3px; }
-.contact-card :focus-visible { outline-color: #fff; }
-.contact-card .btn-small { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.55); }
-.contact-card .btn-small:hover { background: #fff; color: var(--ink-strong); border-color: #fff; }
-.copy-status { font-family: var(--f-meta); font-size: 0.8125rem; color: #fff; min-width: 1px; }
-.copy-status:not(:empty)::before { content: "✓ "; color: var(--accent); }
+.contact-link:hover { color: var(--accent-strong); text-decoration-thickness: 3px; }
+.contact-card .btn-small { background: transparent; color: var(--ink-strong); border-color: var(--ink-strong); }
+.contact-card .btn-small:hover { background: var(--ink-strong); color: #fff; }
+.copy-status { font-family: var(--f-meta); font-size: 0.8125rem; color: var(--ink-strong); min-width: 1px; }
+.copy-status:not(:empty)::before { content: "✓ "; color: var(--accent-strong); }
 @media (min-width: 768px) { .contact-list { grid-template-columns: auto auto; justify-content: start; column-gap: var(--s8); } }
 
 /* ---------- footer ---------- */
@@ -489,14 +462,9 @@ main:focus { outline: none; }
   .tl-item::before, .tl-item::after { display: none; }
   .tl-years { text-align: left; padding: 0; }
   .tl-body { padding: 0; }
-  .chips { gap: 3pt 8pt; }
-  .chip { border: 0; padding: 0; font-size: 9.5pt; }
-  .chip:not(:last-child)::after { content: " ·"; }
   .tool-group { border: 0; padding: 2pt 0; display: flex; gap: 6pt; }
-  .talk { border: 0; padding: 0 0 6pt; }
-  .talk-title { font-size: 11pt; }
-  .contact-card { background: none; color: #000; padding: 0; border-radius: 0; }
-  .contact-card .h-display { color: #000; font-size: 14pt; }
+  .contact-card { border: 0; padding: 0; }
+  .contact-card .h-display { font-size: 14pt; }
   .contact-text { color: #000; font-size: 10pt; margin-bottom: 4pt; }
   .contact-link { color: #000; font-size: 10pt; font-family: var(--f-body); text-decoration: none; }
   .contact-list .label { color: #333; }

@@ -171,11 +171,9 @@
 
   function how(c) {
     return (
-      '<section id="how" class="section reveal" aria-labelledby="how-h"><div class="wrap grid-2">' +
-      "<div>" + heading("how-h", c.ui.sec.how) + '<p class="lead">' + esc(c.how.text) + "</p></div>" +
-      '<div class="panel"><ul class="chips">' +
-      c.how.chips.map(function (x) { return '<li class="chip">' + esc(x) + "</li>"; }).join("") +
-      "</ul></div></div></section>"
+      '<section id="how" class="section reveal" aria-labelledby="how-h"><div class="wrap">' +
+      heading("how-h", c.ui.sec.how) + '<p class="lead">' + esc(c.how.text) + "</p>" +
+      "</div></section>"
     );
   }
 
@@ -197,15 +195,15 @@
     return (
       '<section id="talks" class="section reveal" aria-labelledby="talks-h"><div class="wrap">' +
       heading("talks-h", c.ui.sec.talks) +
-      '<ul class="talks">' +
+      '<ul class="cases">' +
       c.talks
         .map(function (t) {
           return (
-            '<li class="talk">' +
-            '<p class="label talk-date">' + esc(t.date) + "</p>" +
-            '<div><h3 class="talk-title">' + esc(t.title) + "</h3>" +
-            '<p class="talk-meta"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + (t.note ? ". " + esc(t.note) : "") + "</p>" +
-            '<p class="talk-link">' + ext(c, t.url, t.event) + verify(t) + "</p></div>" +
+            '<li class="case">' + verify(t) +
+            '<h3 class="case-title">' + esc(t.title) + "</h3>" +
+            '<p class="case-context"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + (t.note ? ". " + esc(t.note) : "") + "</p>" +
+            '<p class="chip-result">' + esc(t.date) + "</p>" +
+            '<ul class="case-links"><li>' + ext(c, t.url, t.event) + "</li></ul>" +
             "</li>"
           );
         })
