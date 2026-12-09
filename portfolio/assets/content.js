@@ -56,10 +56,7 @@ window.CONTENT = {
       exp: { now: "now" },
       contact: {
         email: "E-mail",
-        linkedin: "LinkedIn",
-        copy: "Copy e-mail",
-        copied: "Copied",
-        copyFailed: "Copy failed. Select the address instead."
+        linkedin: "LinkedIn"
       },
       newTab: "opens in a new tab",
       to: "to",
@@ -180,7 +177,7 @@ window.CONTENT = {
         id: "partners",
         title: "Partnerships that fund the product",
         context: "Partner activations that co-financed development.",
-        chip: "5 partner activations",
+        chip: "5 partner activations in 2026",
         body: {
           context: "Partner activations helped pay for product development.",
           result:
@@ -191,8 +188,8 @@ window.CONTENT = {
       },
       {
         id: "sportinart",
-        title: "Sport in Art e-shop",
-        context: "An e-shop for sport-themed art.",
+        title: "Sport in Art e-shop and magazine",
+        context: "An e-shop and magazine for sport-themed art.",
         chip: "Same playbook as SportID",
         body: {
           context: "Sport in Art is a platform for sport-themed art, with exhibitions, a magazine and an e-shop.",
@@ -268,13 +265,7 @@ window.CONTENT = {
         title: "How to introduce a new project tool and succeed",
         note: ""
       }
-    ],
-
-    contact: {
-      heading: "Let's talk",
-      text:
-        "I'm open to product and growth roles in Prague or remote. The fastest way to reach me is e-mail."
-    }
+    ]
   },
 
   cs: {
@@ -323,10 +314,7 @@ window.CONTENT = {
       exp: { now: "dosud" },
       contact: {
         email: "E-mail",
-        linkedin: "LinkedIn",
-        copy: "Zkopírovat e-mail",
-        copied: "Zkopírováno",
-        copyFailed: "Kopírování se nepovedlo. Adresu si prosím označte."
+        linkedin: "LinkedIn"
       },
       newTab: "otevře se v novém panelu",
       to: "na",
@@ -447,7 +435,7 @@ window.CONTENT = {
         id: "partners",
         title: "Partnerství, která financují produkt",
         context: "Partnerské aktivace, které spolufinancovaly vývoj.",
-        chip: "5 partnerských aktivací",
+        chip: "5 partnerských aktivací v roce 2026",
         body: {
           context: "Partnerské aktivace pomáhaly financovat vývoj produktu.",
           result:
@@ -458,8 +446,8 @@ window.CONTENT = {
       },
       {
         id: "sportinart",
-        title: "E-shop Sport in Art",
-        context: "E-shop se sportovním uměním.",
+        title: "E-shop a magazín Sport in Art",
+        context: "E-shop a magazín se sportovním uměním.",
         chip: "Stejný přístup jako u SportID",
         body: {
           context: "Sport in Art je platforma pro umění se sportovní tematikou, s výstavami, magazínem a e-shopem.",
@@ -534,11 +522,6 @@ window.CONTENT = {
         title: "Jak zavést nový projektový nástroj a uspět",
         note: ""
       }
-    ],
-
-    contact: {
-      heading: "Ozvěte se",
-      text: "Hledám produktovou nebo growth roli v Praze nebo na dálku. Nejrychleji mě zastihnete e-mailem."
-    }
+    ]
   }
 };

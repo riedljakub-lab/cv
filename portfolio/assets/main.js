@@ -86,27 +86,31 @@
     var name = p.name.split(" ").map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
     return (
       '<section class="hero" aria-labelledby="hero-name"><div class="wrap bento">' +
+      '<div class="bento-left">' +
       '<div class="tile tile-intro">' +
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
       '<div class="actions">' +
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
-      '<a class="btn btn-ghost" href="#contact">' + esc(c.ui.hero.contact) + "</a>" +
+      '<a class="btn btn-ghost" href="mailto:' + esc(p.email) + '">' + esc(c.ui.hero.contact) + "</a>" +
       "</div></div>" +
-      '<div class="tile tile-photo">' +
-      '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
-      "</div>" +
       '<div class="tile tile-looking">' +
       '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
       "<p>" + esc(c.hero.looking) + "</p></div>" +
-      '<div class="tile-stack">' +
+      "</div>" +
+      '<div class="bento-right">' +
+      '<div class="tile tile-photo">' +
+      '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
+      "</div>" +
+      '<div class="tile-stack" id="contact">' +
       '<a class="tile tile-link" href="mailto:' + esc(p.email) + '" title="' + esc(p.email) + '">' + ICON_MAIL +
-      '<span class="tile-arrow" aria-hidden="true">↗</span>' +
-      '<span class="tile-value">' + esc(c.ui.contact.email) + '<span class="sr-only">: ' + esc(p.email) + "</span></span></a>" +
+      '<span class="tile-value">' + esc(c.ui.contact.email) + '<span class="sr-only">: ' + esc(p.email) + "</span></span>" +
+      '<span class="tile-arrow" aria-hidden="true">↗</span></a>' +
       '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + ICON_LINKEDIN +
-      '<span class="tile-arrow" aria-hidden="true">↗</span>' +
-      '<span class="tile-value">' + esc(c.ui.contact.linkedin) + '<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span></a>" +
+      '<span class="tile-value">' + esc(c.ui.contact.linkedin) + '<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span>" +
+      '<span class="tile-arrow" aria-hidden="true">↗</span></a>' +
+      "</div>" +
       "</div>" +
       "</div></section>"
     );
@@ -206,26 +210,8 @@
     );
   }
 
-  function contact(c) {
-    var p = c.person;
-    return (
-      '<section id="contact" class="contact reveal" aria-labelledby="contact-h"><div class="wrap">' +
-      '<div class="contact-card">' +
-      heading("contact-h", c.contact.heading, "h-display") +
-      '<p class="contact-text">' + esc(c.contact.text) + "</p>" +
-      '<dl class="contact-list">' +
-      '<div><dt class="label">' + esc(c.ui.contact.email) + "</dt>" +
-      '<dd><a class="contact-link" href="mailto:' + esc(p.email) + '">' + esc(p.email) + "</a>" +
-      ' <button type="button" class="btn btn-small" data-copy="' + esc(p.email) + '">' + esc(c.ui.contact.copy) + "</button>" +
-      ' <span class="copy-status" role="status" aria-live="polite"></span></dd></div>' +
-      '<div><dt class="label">' + esc(c.ui.contact.linkedin) + "</dt>" +
-      "<dd>" + ext(c, p.linkedin, "linkedin.com/in/riedl-jakub", "contact-link") + "</dd></div>" +
-      "</dl></div></div></section>"
-    );
-  }
-
   function renderMain(c) {
-    return [hero, work, experience, toolbox, talks, contact]
+    return [hero, work, experience, toolbox, talks]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }
@@ -384,44 +370,14 @@
     });
   }
 
-  /* clicks: language toggle and copy e-mail */
+  /* clicks: language toggle */
   doc.addEventListener("click", function (e) {
     var langBtn = e.target.closest("[data-lang]");
     if (langBtn) {
       switchLang(langBtn.getAttribute("data-lang"));
       return;
     }
-    var copyBtn = e.target.closest("[data-copy]");
-    if (copyBtn) {
-      var status = copyBtn.parentNode.querySelector(".copy-status");
-      var ui = root.CONTENT[currentLang].ui.contact;
-      var done = function (ok) {
-        status.textContent = ok ? ui.copied : ui.copyFailed;
-        clearTimeout(copyBtn._t);
-        copyBtn._t = setTimeout(function () { status.textContent = ""; }, 2500);
-      };
-      var text = copyBtn.getAttribute("data-copy");
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
-      } else {
-        done(fallbackCopy(text));
-      }
-    }
   });
-
-  function fallbackCopy(text) {
-    var ta = doc.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    doc.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = doc.execCommand("copy"); } catch (e) {}
-    doc.body.removeChild(ta);
-    return ok;
-  }
 
   render(initialLang());
   html.classList.remove("lang-pending");
