@@ -1,4 +1,4 @@
-# Jakub Riedl · portfolio and CV
+# Jakub Riedl · portfolio
 
 A bilingual (English by default, Czech on switch) one-page portfolio.
 Plain HTML, CSS and JavaScript. No framework, no build step, no trackers.
@@ -18,8 +18,6 @@ assets/photo.jpg    your portrait (square, about 640×640 or larger)
 assets/og-en.png    social preview images, 1200×630
 assets/og-cs.png
 assets/favicon.svg
-cv/Jakub_Riedl_CV_EN.pdf
-cv/Jakub_Riedl_CV_CZ.pdf
 tools/              optional helper scripts (Node 18+)
 ```
 
@@ -44,15 +42,6 @@ Tips:
 - **Fact flags:** `verify: true` on an item adds an `<!-- VERIFY -->` comment in the HTML. Remove the flag once you've checked the fact.
 - **Last updated:** change `meta.updated` (format `YYYY-MM`) in both languages.
 - **Meta tags:** the English title, description and OG tags in the `<head>` of `index.html` are static. If you change them in `content.js`, change them there too.
-
-## Swapping the CV PDFs
-
-Replace the files in `cv/` and keep the same names:
-
-- `cv/Jakub_Riedl_CV_EN.pdf`
-- `cv/Jakub_Riedl_CV_CZ.pdf`
-
-If you rename them, update `meta.cv` in both languages in `content.js` and the `href` of the nav button in `index.html`.
 
 ## Photo
 

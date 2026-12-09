@@ -92,10 +92,7 @@
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="tagline">' + esc(c.hero.tagline) + "</p>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
-      '<div class="actions">' +
-      '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
-      '<a class="btn btn-ghost" href="mailto:' + esc(p.email) + '">' + esc(c.ui.hero.contact) + "</a>" +
-      "</div></div>" +
+      "</div>" +
       '<div class="tile tile-looking">' +
       '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
       "<p>" + esc(c.hero.looking) + "</p></div>" +
@@ -105,32 +102,15 @@
       '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div>" +
       '<div class="tile-stack">' +
-      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '" title="' + esc(p.email) + '">' + ICON_MAIL +
+      '<a class="tile tile-link tile-cta-main" href="mailto:' + esc(p.email) + '" title="' + esc(p.email) + '">' + ICON_MAIL +
       '<span class="tile-value">' + esc(c.ui.contact.email) + '<span class="sr-only">: ' + esc(p.email) + "</span></span>" +
       '<span class="tile-arrow" aria-hidden="true">↗</span></a>' +
-      '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + ICON_LINKEDIN +
+      '<a class="tile tile-link tile-cta-alt" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + ICON_LINKEDIN +
       '<span class="tile-value">' + esc(c.ui.contact.linkedin) + '<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span>" +
       '<span class="tile-arrow" aria-hidden="true">↗</span></a>' +
       "</div>" +
       "</div>" +
       "</div></section>"
-    );
-  }
-
-  function results(c) {
-    return (
-      '<section id="results" class="section reveal" aria-labelledby="results-h"><div class="wrap">' +
-      heading("results-h", c.ui.sec.results) +
-      '<ul class="results">' +
-      c.results
-        .map(function (r) {
-          return (
-            '<li class="result"><span class="result-num">' + arrows(c, esc(r.num)) + "</span>" +
-            '<h3 class="result-title">' + esc(r.title) + "</h3><p>" + esc(r.text) + "</p></li>"
-          );
-        })
-        .join("") +
-      "</ul></div></section>"
     );
   }
 
@@ -174,23 +154,6 @@
       heading("work-h", c.ui.sec.work) +
       '<div class="projects">' + c.work.map(function (w) { return project(c, w); }).join("") + "</div>" +
       "</div></section>"
-    );
-  }
-
-  function how(c) {
-    return (
-      '<section id="how" class="section reveal" aria-labelledby="how-h"><div class="wrap">' +
-      heading("how-h", c.ui.sec.how) +
-      '<ol class="how">' +
-      c.how
-        .map(function (h, i) {
-          return (
-            '<li class="how-item"><span class="how-n label" aria-hidden="true">0' + (i + 1) + "</span>" +
-            '<h3 class="how-title">' + esc(h.title) + "</h3><p>" + esc(h.text) + "</p></li>"
-          );
-        })
-        .join("") +
-      "</ol></div></section>"
     );
   }
 
@@ -256,15 +219,6 @@
     );
   }
 
-  function about(c) {
-    return (
-      '<section id="about" class="section reveal" aria-labelledby="about-h"><div class="wrap about">' +
-      heading("about-h", c.ui.sec.about) +
-      '<div class="about-text">' + c.about.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
-      "</div></section>"
-    );
-  }
-
   function contact(c) {
     var p = c.person;
     return (
@@ -276,13 +230,12 @@
       "<li>" + ext(c, p.linkedin, c.ui.contact.linkedin, "btn btn-ghost") + "</li>" +
       "<li>" + ext(c, c.contact.github, c.ui.contact.github, "btn btn-ghost") + "<!-- VERIFY --></li>" +
       '<li><a class="btn btn-ghost" href="mailto:' + esc(p.email) + '">' + esc(c.ui.contact.email) + "</a></li>" +
-      '<li><a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a></li>" +
       "</ul></div></div></section>"
     );
   }
 
   function renderMain(c) {
-    return [hero, results, work, how, experience, talks, about, toolbox, contact]
+    return [hero, work, experience, talks, toolbox, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }
@@ -354,9 +307,6 @@
     });
     doc.querySelectorAll("[data-updated]").forEach(function (el) {
       el.textContent = monthYear(c, c.meta.updated);
-    });
-    doc.querySelectorAll("[data-cv]").forEach(function (el) {
-      el.setAttribute("href", c.meta.cv);
     });
     doc.querySelectorAll("[data-lang]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === c.meta.lang));

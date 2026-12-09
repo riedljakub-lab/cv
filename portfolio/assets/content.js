@@ -19,7 +19,6 @@ window.CONTENT = {
       description:
         "Product and growth manager from Prague. Four years of building digital products, CRM and online customer journeys for Czech sports events like Jizerská 50 and Běhej lesy.",
       ogImage: "assets/og-en.png",
-      cv: "cv/Jakub_Riedl_CV_EN.pdf",
       updated: "2026-12"
     },
 
@@ -64,7 +63,8 @@ window.CONTENT = {
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
-        github: "GitHub"
+        github: "GitHub",
+      linkedinNew: "LinkedIn (opens in a new tab)"
       },
       newTab: "opens in a new tab",
       to: "to",
@@ -92,39 +92,6 @@ window.CONTENT = {
       ],
       looking: "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work. If it helps, I can start right away."
     },
-
-    results: [
-      {
-        num: "+28%",
-        title: "Revenue growth",
-        text: "Year-on-year revenue growth in 2025, supported by CRM, retention and customer journey improvements."
-      },
-      {
-        num: "13 → 4",
-        title: "Registration steps",
-        text: "Simplifying race registration while preserving existing customer accounts and historical results."
-      },
-      {
-        num: "+18%",
-        title: "Organic traffic",
-        text: "Year-on-year growth across project websites in 2025."
-      },
-      {
-        num: "50",
-        title: "Internal users",
-        text: "Company-wide adoption of a new project management tool."
-      },
-      {
-        num: "8",
-        title: "Sports projects",
-        text: "Product development, customer experience and digital operations across eight sports projects."
-      },
-      {
-        num: "4",
-        title: "Team members",
-        text: "Founded and led a team covering product, data and marketing."
-      }
-    ],
 
     work: [
       {
@@ -419,29 +386,6 @@ window.CONTENT = {
       }
     ],
 
-    how: [
-      {
-        title: "Understand the problem first",
-        text: "I prefer to understand why something needs to change before deciding what to build. Customer feedback, data and business requirements help me separate actual problems from individual requests."
-      },
-      {
-        title: "Prioritise by impact",
-        text: "Working across eight projects taught me that not everything can be a priority. I focus on changes that have the greatest potential impact and explain why other requests need to wait."
-      },
-      {
-        title: "Work closely with development",
-        text: "I translate customer and business needs into clear requirements, discuss possible solutions with developers and stay involved throughout delivery."
-      },
-      {
-        title: "Test and improve",
-        text: "I use data, customer feedback and experimentation to evaluate changes. Shipping a feature is not the end of the process."
-      },
-      {
-        title: "Build with available resources",
-        text: "I enjoy working in small teams where people take responsibility, make decisions and find practical solutions without unnecessary complexity."
-      }
-    ],
-
     experience: [
       {
         org: "Explorer Dog",
@@ -530,13 +474,6 @@ window.CONTENT = {
       }
     ],
 
-    about: [
-      "My path to product wasn't straightforward. I studied sports management, moved into e-commerce and marketing, and gradually found myself working closer to technology and product development.",
-      "What I enjoy about bouldering is finding a route that isn't obvious at first. Work is similar. Understanding the problem, figuring out the individual steps and finding a solution that works.",
-      "I like working with data, experimenting with ideas and seeing how decisions translate into actual results.",
-      "After four years of building a team and working across multiple projects, I want to focus more deeply on product development, understand its users and get closer to technology."
-    ],
-
     contact: {
       heading: "Let's talk",
       text: "I'm interested in product roles where I can work closely with development, understand customer problems, make decisions based on data and see ideas turn into working products.",
@@ -554,7 +491,6 @@ window.CONTENT = {
       description:
         "Product a growth manager z Prahy. Čtyři roky jsem budoval digitální produkty, CRM a online zákaznickou cestu pro české sportovní akce jako Jizerská 50 nebo Běhej lesy.",
       ogImage: "assets/og-cs.png",
-      cv: "cv/Jakub_Riedl_CV_CZ.pdf",
       updated: "2026-12"
     },
 
@@ -599,7 +535,8 @@ window.CONTENT = {
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
-        github: "GitHub"
+        github: "GitHub",
+      linkedinNew: "LinkedIn (otevře se v novém panelu)"
       },
       newTab: "otevře se v novém panelu",
       to: "na",
@@ -627,39 +564,6 @@ window.CONTENT = {
       ],
       looking: "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce. A kdyby se to hodilo, můžu začít hned."
     },
-
-    results: [
-      {
-        num: "+28\u00a0%",
-        title: "Růst tržeb",
-        text: "Meziroční růst tržeb v roce 2025, ke kterému přispěla práce s CRM, retencí a zlepšování zákaznické cesty."
-      },
-      {
-        num: "13 → 4",
-        title: "Kroků registrace",
-        text: "Zjednodušení registrace na závod při zachování stávajících zákaznických účtů a historických výsledků."
-      },
-      {
-        num: "+18\u00a0%",
-        title: "Organická návštěvnost",
-        text: "Meziroční růst napříč weby projektů v roce 2025."
-      },
-      {
-        num: "50",
-        title: "Interních uživatelů",
-        text: "Firemní zavedení nového nástroje pro řízení projektů."
-      },
-      {
-        num: "8",
-        title: "Sportovních projektů",
-        text: "Vývoj produktu, zákaznická zkušenost a digitální provoz napříč osmi sportovními projekty."
-      },
-      {
-        num: "4",
-        title: "Členové týmu",
-        text: "Založení a vedení týmu pro produkt, data a marketing."
-      }
-    ],
 
     work: [
       {
@@ -954,29 +858,6 @@ window.CONTENT = {
       }
     ],
 
-    how: [
-      {
-        title: "Nejdřív pochopit problém",
-        text: "Než rozhodnu, co postavit, chci pochopit, proč se má něco změnit. Zpětná vazba zákazníků, data a obchodní požadavky mi pomáhají oddělit skutečné problémy od jednotlivých přání."
-      },
-      {
-        title: "Priorizovat podle dopadu",
-        text: "Práce na osmi projektech mě naučila, že priorita nemůže být všechno. Soustředím se na změny s největším potenciálním dopadem a vysvětluji, proč ostatní požadavky musí počkat."
-      },
-      {
-        title: "Úzce spolupracovat s vývojem",
-        text: "Potřeby zákazníků a byznysu převádím do srozumitelných zadání, možná řešení probírám s vývojáři a zůstávám zapojený po celou dobu dodání."
-      },
-      {
-        title: "Zkoušet a zlepšovat",
-        text: "Změny vyhodnocuji pomocí dat, zpětné vazby zákazníků a experimentů. Nasazení funkce není konec procesu."
-      },
-      {
-        title: "Stavět s tím, co je k dispozici",
-        text: "Baví mě práce v malých týmech, kde lidé přebírají odpovědnost, rozhodují se a hledají praktická řešení bez zbytečné složitosti."
-      }
-    ],
-
     experience: [
       {
         org: "Explorer Dog",
@@ -1063,13 +944,6 @@ window.CONTENT = {
         title: "Jak zavést nový nástroj pro řízení projektů a uspět",
         text: "Praktické zkušenosti se zaváděním nástroje pro řízení projektů napříč firmou, změnou zavedených procesů a pomocí týmům přijmout nový způsob práce."
       }
-    ],
-
-    about: [
-      "Moje cesta k produktu nebyla přímočará. Vystudoval jsem sportovní management, přešel do e-commerce a marketingu a postupně se dostal blíž k technologii a vývoji produktu.",
-      "Na boulderu mě baví hledat cestu, která na první pohled není vidět. V práci je to podobné. Pochopit problém, rozložit ho na jednotlivé kroky a najít řešení, které funguje.",
-      "Rád pracuji s daty, zkouším nápady a vidím, jak se rozhodnutí propisují do skutečných výsledků.",
-      "Po čtyřech letech budování týmu a práce na více projektech se chci hlouběji věnovat vývoji produktu, rozumět jeho uživatelům a být blíž technologii."
     ],
 
     contact: {
