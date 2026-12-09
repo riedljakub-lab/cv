@@ -86,8 +86,7 @@
     var name = p.name.split(" ").map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
     return (
       '<section class="hero" aria-labelledby="hero-name"><div class="wrap bento">' +
-      '<div class="tile tile-main">' +
-      '<div class="main-top">' +
+      '<div class="tile tile-intro">' +
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
@@ -95,22 +94,19 @@
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
       '<a class="btn btn-ghost" href="#contact">' + esc(c.ui.hero.contact) + "</a>" +
       "</div></div>" +
-      '<div class="main-looking">' +
-      '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
-      "<p>" + esc(c.hero.looking) + "</p></div>" +
-      "</div>" +
-      '<div class="bento-side">' +
       '<div class="tile tile-photo">' +
       '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div>" +
-      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '">' + ICON_MAIL +
-      '<span class="sr-only">' + esc(c.ui.contact.email) + ': </span>' +
+      '<div class="tile tile-looking">' +
+      '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
+      "<p>" + esc(c.hero.looking) + "</p></div>" +
+      '<div class="tile-stack">' +
+      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '" title="' + esc(p.email) + '">' + ICON_MAIL +
       '<span class="tile-arrow" aria-hidden="true">↗</span>' +
-      '<span class="tile-value">' + esc(p.email) + "</span></a>" +
+      '<span class="tile-value">' + esc(c.ui.contact.email) + '<span class="sr-only">: ' + esc(p.email) + "</span></span></a>" +
       '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + ICON_LINKEDIN +
-      '<span class="sr-only">' + esc(c.ui.contact.linkedin) + ': </span>' +
       '<span class="tile-arrow" aria-hidden="true">↗</span>' +
-      '<span class="tile-value">riedl-jakub<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span></a>" +
+      '<span class="tile-value">' + esc(c.ui.contact.linkedin) + '<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span></a>" +
       "</div>" +
       "</div></section>"
     );
@@ -176,14 +172,6 @@
     );
   }
 
-  function how(c) {
-    return (
-      '<section id="how" class="section reveal" aria-labelledby="how-h"><div class="wrap">' +
-      heading("how-h", c.ui.sec.how) + '<p class="lead">' + esc(c.how.text) + "</p>" +
-      "</div></section>"
-    );
-  }
-
   function toolbox(c) {
     return (
       '<section id="toolbox" class="section reveal" aria-labelledby="tools-h"><div class="wrap">' +
@@ -237,7 +225,7 @@
   }
 
   function renderMain(c) {
-    return [hero, work, experience, how, toolbox, talks, contact]
+    return [hero, work, experience, toolbox, talks, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }

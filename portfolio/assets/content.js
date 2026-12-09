@@ -40,7 +40,6 @@ window.CONTENT = {
         glance: "At a glance",
         looking: "What I'm looking for",
         work: "Selected work",
-        how: "How I work",
         toolbox: "Toolbox",
         talks: "Talks and workshops",
       },
@@ -245,11 +244,6 @@ window.CONTENT = {
       }
     ],
 
-    how: {
-      text:
-        "I start with the problem, not the feature. I write clear specs, decide by data, and I'm not afraid to say no to a request and explain why. I check every change with users and in the numbers."
-    },
-
     toolbox: [
       { group: "AI", tools: ["Claude Code", "ChatGPT", "MCP"] },
       { group: "Data", tools: ["GA4", "GTM", "Google Search Console", "SQL (for reports)"] },
@@ -313,7 +307,6 @@ window.CONTENT = {
         glance: "V kostce",
         looking: "Co hledám",
         work: "Vybrané projekty",
-        how: "Jak pracuji",
         toolbox: "Nástroje",
         talks: "Přednášky a workshopy",
       },
@@ -516,11 +509,6 @@ window.CONTENT = {
         lines: ["Správa e-shopu na Shoptetu, SEO, placené reklamy, analytiky a online komunikace."]
       }
     ],
-
-    how: {
-      text:
-        "Začínám u problému, ne u funkce. Píšu jasná zadání, rozhoduji podle dat a nebojím se požadavek odmítnout a srozumitelně vysvětlit proč. Každou změnu ověřuji s uživateli i v číslech."
-    },
 
     toolbox: [
       { group: "AI", tools: ["Claude Code", "ChatGPT", "MCP"] },
