@@ -80,35 +80,31 @@
 
   function hero(c) {
     var p = c.person;
+    var name = p.name.split(" ").map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
     return (
-      '<section class="hero" aria-labelledby="hero-name"><div class="wrap hero-grid">' +
-      '<div class="hero-text">' +
+      '<section class="hero" aria-labelledby="hero-name"><div class="wrap bento">' +
+      '<div class="tile tile-intro">' +
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
-      '<h1 id="hero-name" class="name">' + esc(p.name) + "</h1>" +
+      '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
       '<div class="actions">' +
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
       '<a class="btn btn-ghost" href="#contact">' + esc(c.ui.hero.contact) + "</a>" +
+      "</div></div>" +
+      '<div class="tile tile-photo">' +
+      '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div>" +
-      '<ul class="hero-links">' +
-      '<li><a href="mailto:' + esc(p.email) + '">' + esc(p.email) + "</a></li>" +
-      "<li>" + ext(c, p.linkedin, "LinkedIn") + "</li>" +
-      "</ul></div>" +
-      '<div class="hero-photo"><div class="hero-panel"><div class="photo-frame">' +
-      '<span class="photo-fallback" aria-hidden="true">JR</span>' +
-      '<img src="assets/photo.jpg" width="720" height="720" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
-      '</div><span class="panel-dot" aria-hidden="true"></span></div></div>' +
-      '<a class="scroll-cue label" href="#about"><span aria-hidden="true">↓</span> ' + esc(c.ui.nav.about) + "</a>" +
-      "</div></section>"
-    );
-  }
-
-  function about(c) {
-    return (
-      '<section id="about" class="section reveal" aria-labelledby="about-h"><div class="wrap grid-2">' +
-      "<div>" + heading("about-h", c.about.heading) + '<p class="lead">' + esc(c.about.text) + "</p></div>" +
-      '<div class="panel">' +
-      '<h3 class="h-sub">' + esc(c.ui.sec.looking) + "</h3><p>" + esc(c.about.looking) + "</p></div>" +
+      '<div class="tile tile-looking">' +
+      '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
+      "<p>" + esc(c.hero.looking) + "</p></div>" +
+      '<div class="tile-stack">' +
+      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '">' +
+      '<span class="label">' + esc(c.ui.contact.email) + '</span><span class="tile-arrow" aria-hidden="true">↗</span>' +
+      '<span class="tile-value">' + esc(p.email) + "</span></a>" +
+      '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' +
+      '<span class="label">' + esc(c.ui.contact.linkedin) + '</span><span class="tile-arrow" aria-hidden="true">↗</span>' +
+      '<span class="tile-value">riedl-jakub<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span></a>" +
+      "</div>" +
       "</div></section>"
     );
   }
@@ -237,7 +233,7 @@
   }
 
   function renderMain(c) {
-    return [hero, about, work, experience, how, toolbox, talks, contact]
+    return [hero, work, experience, how, toolbox, talks, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }

@@ -28,7 +28,6 @@ window.CONTENT = {
       nav: {
         label: "Main",
         home: "JR, Jakub Riedl, back to top",
-        about: "About",
         work: "Work",
         experience: "Experience",
         talks: "Talks",
@@ -82,13 +81,7 @@ window.CONTENT = {
       intro: [
         "I build digital products people come back to.",
         "For the last four years I ran product, data and growth at RAUL, the agency behind Jizerská 50 and Běhej lesy."
-      ]
-    },
-
-    about: {
-      heading: "About",
-      text:
-        "On a boulder I like finding the line that isn't visible at first. Work is similar. First I want to understand the problem, then put the steps together and find a solution that works for users and for the business. I like places where things get tried, measured and moved forward. I'm honest, I like working with data, and the best moments are when a good idea turns into something that actually works.",
+      ],
       looking:
         "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work. If it helps, I can start right away."
     },
@@ -325,7 +318,6 @@ window.CONTENT = {
       nav: {
         label: "Hlavní",
         home: "JR, Jakub Riedl, zpět nahoru",
-        about: "O mně",
         work: "Projekty",
         experience: "Zkušenosti",
         talks: "Přednášky",
@@ -379,13 +371,7 @@ window.CONTENT = {
       intro: [
         "Stavím digitální produkty, ke kterým se lidé vracejí.",
         "Poslední čtyři roky jsem v RAULu, agentuře za Jizerskou 50 nebo Běhej lesy, vedl produkt, data a růst."
-      ]
-    },
-
-    about: {
-      heading: "O mně",
-      text:
-        "Na boulderu mě baví hledat cestu, která na první pohled není vidět. V práci je to podobné. Nejdřív pochopit problém, pak si poskládat jednotlivé kroky a najít řešení, které funguje pro uživatele i business. Mám rád prostředí, kde se věci zkoušejí, vyhodnocují a posouvají dál. Jsem upřímný, rád pracuji s daty a nejvíc mě baví chvíle, kdy se z dobrého nápadu podaří udělat něco, co opravdu funguje.",
+      ],
       looking:
         "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce. A kdyby se to hodilo, můžu začít hned."
     },
