@@ -83,17 +83,22 @@
     return (
       '<section class="hero" aria-labelledby="hero-name"><div class="wrap hero-grid">' +
       '<div class="hero-text">' +
+      '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + esc(p.name) + "</h1>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
-      '<p class="meta-line"><span class="label">' + esc(p.location) + "</span></p>" +
       '<div class="actions">' +
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
       '<a class="btn btn-ghost" href="#contact">' + esc(c.ui.hero.contact) + "</a>" +
-      "</div></div>" +
-      '<div class="hero-photo"><div class="photo-frame">' +
+      "</div>" +
+      '<ul class="hero-links">' +
+      '<li><a href="mailto:' + esc(p.email) + '">' + esc(p.email) + "</a></li>" +
+      "<li>" + ext(c, p.linkedin, "LinkedIn") + "</li>" +
+      "</ul></div>" +
+      '<div class="hero-photo"><div class="hero-panel"><div class="photo-frame">' +
       '<span class="photo-fallback" aria-hidden="true">JR</span>' +
       '<img src="assets/photo.jpg" width="720" height="720" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
-      "</div></div>" +
+      '</div><span class="panel-dot" aria-hidden="true"></span></div></div>' +
+      '<a class="scroll-cue label" href="#about"><span aria-hidden="true">↓</span> ' + esc(c.ui.nav.about) + "</a>" +
       "</div></section>"
     );
   }
