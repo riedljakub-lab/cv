@@ -218,37 +218,6 @@
     );
   }
 
-  function education(c) {
-    return (
-      '<section id="education" class="section reveal" aria-labelledby="edu-h"><div class="wrap">' +
-      heading("edu-h", c.ui.sec.education) +
-      '<ul class="timeline timeline-plain">' +
-      c.education
-        .map(function (e) {
-          return (
-            '<li class="tl-item"><p class="tl-years label">' + esc(years(c, e.dates)) + "</p>" +
-            '<div class="tl-body"><h3 class="tl-org">' + esc(e.school) + "</h3>" +
-            '<p class="tl-role">' + esc(e.degree) + "</p>" +
-            '<p class="tl-thesis"><span class="label">' + esc(c.ui.exp.thesis) + "</span> " + esc(e.thesis) + "</p>" +
-            "</div></li>"
-          );
-        })
-        .join("") +
-      "</ul></div></section>"
-    );
-  }
-
-  function langs(c) {
-    return (
-      '<section id="languages" class="section reveal" aria-labelledby="lang-h int-h"><div class="wrap grid-2 small-cols">' +
-      "<div>" + heading("lang-h", c.ui.sec.languages) +
-      '<ul class="plain">' + c.languages.map(function (l) { return "<li><strong>" + esc(l.name) + "</strong>, " + esc(l.level) + "</li>"; }).join("") + "</ul></div>" +
-      "<div>" + heading("int-h", c.ui.sec.interests) +
-      '<ul class="plain">' + c.interests.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul></div>" +
-      "</div></section>"
-    );
-  }
-
   function contact(c) {
     var p = c.person;
     return (
@@ -268,7 +237,7 @@
   }
 
   function renderMain(c) {
-    return [hero, about, work, experience, how, toolbox, talks, education, langs, contact]
+    return [hero, about, work, experience, how, toolbox, talks, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }

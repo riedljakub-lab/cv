@@ -44,9 +44,6 @@ window.CONTENT = {
         how: "How I work",
         toolbox: "Toolbox",
         talks: "Talks and workshops",
-        education: "Education",
-        languages: "Languages",
-        interests: "Interests"
       },
       card: {
         context: "Context",
@@ -58,7 +55,7 @@ window.CONTENT = {
       },
       cv: { download: "Download CV" },
       hero: { contact: "Get in touch", photoAlt: "Portrait of Jakub Riedl" },
-      exp: { now: "now", thesis: "Thesis" },
+      exp: { now: "now" },
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
@@ -113,6 +110,7 @@ window.CONTENT = {
           { label: "SportID", url: "https://sportid.online" },
           { label: "Jizerská 50", url: "https://www.jiz50.cz", verify: true },
           { label: "Běhej lesy", url: "https://behejlesy.cz" },
+          { label: "Behaj lesmi", url: "https://behajlesmi.sk", verify: true },
           { label: "Road Classics", url: "https://sportid.online/en/lp_roadclassics/p55", verify: true }
         ]
       },
@@ -129,7 +127,10 @@ window.CONTENT = {
             "Year on year, 1,800 more runners registered again. I presented the Běhej lesy case on the SmartEmailing stage at Czech Online Expo 2026."
         },
         note: { text: "About 12% of SportID revenue came straight from email.", verify: true },
-        links: [{ label: "Běhej lesy", url: "https://behejlesy.cz" }]
+        links: [
+          { label: "SportID", url: "https://sportid.online" },
+          { label: "Běhej lesy", url: "https://behejlesy.cz" }
+        ]
       },
       {
         id: "crm",
@@ -164,10 +165,8 @@ window.CONTENT = {
         context: "Business tools connected to Claude.",
         chip: "3 tools on MCP",
         body: {
-          context:
-            "I've worked with SmartEmailing, Freelo and Raynet every day for years, and I talk to all three companies directly about their products. So I know SaaS well from the customer's side.",
           did:
-            "I use Claude Code and ChatGPT for research, specs, data analysis and prototyping. I connected SmartEmailing, Freelo and Raynet to Claude through MCP.",
+            "I use Claude Code and ChatGPT for research, specs, workflows, data analysis, artifact creation and prototyping. I connected SmartEmailing, Freelo and Raynet to Claude through MCP.",
           result: "Dashboards for management, projects and PR, built on top of those connections."
         },
         links: []
@@ -210,21 +209,8 @@ window.CONTENT = {
           did:
             "I ran the product side of the e-shop the same way as SportID, with the agency Involve as the development partner."
         },
-        verify: true,
-        links: []
+        links: [{ label: "Sport in Art", url: "https://sportin.art/" }]
       },
-      {
-        id: "ecommerce",
-        title: "E-commerce roots",
-        context: "Where it started, and where I still help.",
-        chip: "Shoptet since 2018",
-        body: {
-          did:
-            "Before RAUL I ran the Shoptet e-shop of Koupelnové studio ČERO for three years, covering SEO, paid ads, analytics and online communication. Then I founded Marketing Motion and delivered websites, marketing and campaigns for smaller clients, from the proposal to delivery and budget. Today I'm helping a new Shoptet e-shop with dog beds, Explorer Dog, get off the ground.",
-          result: "That's why I know how much a merchant values a tool that saves time and brings traffic."
-        },
-        links: [{ label: "Explorer Dog", url: "https://www.theexplorerdog.com/" }]
-      }
     ],
 
     experience: [
@@ -314,22 +300,6 @@ window.CONTENT = {
       }
     ],
 
-    education: [
-      {
-        school: "Charles University, Prague",
-        dates: { from: 2019, to: 2021 },
-        degree: "Mgr., Management of Physical Education and Sport",
-        thesis: "Multi-level quantitative evaluation of the use of foreigners in Czech football"
-      }
-    ],
-
-    languages: [
-      { name: "Czech", level: "native" },
-      { name: "English", level: "C1, near-native spoken" },
-      { name: "German", level: "A2" }
-    ],
-    interests: ["Bouldering", "Running", "Cooking", "Psychology and longevity"],
-
     contact: {
       heading: "Let's talk",
       text:
@@ -371,9 +341,6 @@ window.CONTENT = {
         how: "Jak pracuji",
         toolbox: "Nástroje",
         talks: "Přednášky a workshopy",
-        education: "Vzdělání",
-        languages: "Jazyky",
-        interests: "Zájmy"
       },
       card: {
         context: "Kontext",
@@ -385,7 +352,7 @@ window.CONTENT = {
       },
       cv: { download: "Stáhnout CV" },
       hero: { contact: "Napište mi", photoAlt: "Portrét Jakuba Riedla" },
-      exp: { now: "dosud", thesis: "Diplomová práce" },
+      exp: { now: "dosud" },
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
@@ -440,6 +407,7 @@ window.CONTENT = {
           { label: "SportID", url: "https://sportid.online" },
           { label: "Jizerská 50", url: "https://www.jiz50.cz", verify: true },
           { label: "Běhej lesy", url: "https://behejlesy.cz" },
+          { label: "Behaj lesmi", url: "https://behajlesmi.sk", verify: true },
           { label: "Road Classics", url: "https://sportid.online/en/lp_roadclassics/p55", verify: true }
         ]
       },
@@ -456,7 +424,10 @@ window.CONTENT = {
             "Meziročně se znovu přihlásilo o 1 800 závodníků víc. Případovou studii Běhej lesy jsem prezentoval na SmartEmailing Stage na Czech Online Expo 2026."
         },
         note: { text: "Zhruba 12 % tržeb SportID přišlo přímo z e-mailu.", verify: true },
-        links: [{ label: "Běhej lesy", url: "https://behejlesy.cz" }]
+        links: [
+          { label: "SportID", url: "https://sportid.online" },
+          { label: "Běhej lesy", url: "https://behejlesy.cz" }
+        ]
       },
       {
         id: "crm",
@@ -491,10 +462,8 @@ window.CONTENT = {
         context: "Firemní nástroje napojené na Claude.",
         chip: "3 nástroje přes MCP",
         body: {
-          context:
-            "Se SmartEmailingem, Freelem a Raynetem pracuji roky každý den a se všemi třemi firmami jsem v přímém kontaktu. SaaS proto dobře znám z pohledu zákazníka.",
           did:
-            "Claude Code a ChatGPT používám na research, zadání, analýzu dat a prototypování. SmartEmailing, Freelo a Raynet jsem přes MCP napojil na Claude.",
+            "Claude Code a ChatGPT používám na research, zadání, workflows, datovou analýzu, tvorbu artefaktů a prototypování. SmartEmailing, Freelo a Raynet jsem přes MCP napojil na Claude.",
           result: "Dashboardy pro management, projekty a PR postavené nad těmito napojeními."
         },
         links: []
@@ -536,21 +505,8 @@ window.CONTENT = {
           context: "Sport in Art je platforma pro umění se sportovní tematikou, s výstavami, magazínem a e-shopem.",
           did: "Produktovou stránku e-shopu jsem vedl stejně jako u SportID, vývoj dodávala agentura Involve."
         },
-        verify: true,
-        links: []
+        links: [{ label: "Sport in Art", url: "https://sportin.art/" }]
       },
-      {
-        id: "ecommerce",
-        title: "Kořeny v e-commerce",
-        context: "Kde to začalo a kde pořád pomáhám.",
-        chip: "Shoptet od roku 2018",
-        body: {
-          did:
-            "Před RAULem jsem tři roky vedl e-shop Koupelnového studia ČERO na Shoptetu, od SEO přes placené reklamy a analytiku až po online komunikaci. Pak jsem založil Marketing Motion a dodával weby, marketing a kampaně pro menší klienty, od návrhu po dodání i rozpočet. Teď pomáhám s rozjezdem nového e-shopu se psími pelechy Explorer Dog.",
-          result: "Vím proto, jak moc obchodník ocení nástroj, který mu šetří čas a přivádí návštěvnost."
-        },
-        links: [{ label: "Explorer Dog", url: "https://www.theexplorerdog.com/" }]
-      }
     ],
 
     experience: [
@@ -639,22 +595,6 @@ window.CONTENT = {
         verify: true
       }
     ],
-
-    education: [
-      {
-        school: "Univerzita Karlova, Praha",
-        dates: { from: 2019, to: 2021 },
-        degree: "Mgr. Management tělesné výchovy a sportu",
-        thesis: "Multi-level kvantitativní vyhodnocení využití cizinců v českém fotbalu"
-      }
-    ],
-
-    languages: [
-      { name: "Čeština", level: "rodilý mluvčí" },
-      { name: "Angličtina", level: "C1" },
-      { name: "Němčina", level: "A2" }
-    ],
-    interests: ["Bouldering", "Běh", "Vaření", "Psychologie a longevity"],
 
     contact: {
       heading: "Ozvěte se",
