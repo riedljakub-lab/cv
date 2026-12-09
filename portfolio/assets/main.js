@@ -90,6 +90,7 @@
       '<div class="tile tile-intro">' +
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
+      '<p class="tagline">' + esc(c.hero.tagline) + "</p>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
       '<div class="actions">' +
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
@@ -103,7 +104,7 @@
       '<div class="tile tile-photo">' +
       '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div>" +
-      '<div class="tile-stack" id="contact">' +
+      '<div class="tile-stack">' +
       '<a class="tile tile-link" href="mailto:' + esc(p.email) + '" title="' + esc(p.email) + '">' + ICON_MAIL +
       '<span class="tile-value">' + esc(c.ui.contact.email) + '<span class="sr-only">: ' + esc(p.email) + "</span></span>" +
       '<span class="tile-arrow" aria-hidden="true">↗</span></a>' +
@@ -116,36 +117,80 @@
     );
   }
 
-  function workCard(c, w) {
-    var parts = ["context", "did", "result"]
-      .filter(function (k) { return w.body[k]; })
-      .map(function (k) {
-        return '<div class="case-part"><h4 class="label">' + esc(c.ui.card[k]) + "</h4><p>" + esc(w.body[k]) + "</p></div>";
+  function results(c) {
+    return (
+      '<section id="results" class="section reveal" aria-labelledby="results-h"><div class="wrap">' +
+      heading("results-h", c.ui.sec.results) +
+      '<ul class="results">' +
+      c.results
+        .map(function (r) {
+          return (
+            '<li class="result"><span class="result-num">' + arrows(c, esc(r.num)) + "</span>" +
+            '<h3 class="result-title">' + esc(r.title) + "</h3><p>" + esc(r.text) + "</p></li>"
+          );
+        })
+        .join("") +
+      "</ul></div></section>"
+    );
+  }
+
+  function project(c, w) {
+    var lists = (w.lists || [])
+      .map(function (l, i) {
+        return (
+          '<div class="plist' + (i === 1 ? " plist-results" : "") + '"><h4 class="label">' + esc(l.label) + "</h4><ul>" +
+          l.items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+          "</ul></div>"
+        );
       })
       .join("");
-    if (w.note) parts += '<p class="case-note">' + esc(w.note.text) + verify(w.note) + "</p>";
-    var links = w.links.length
-      ? '<ul class="case-links" aria-label="' + esc(c.ui.card.links) + '">' +
+    var subs = (w.subs || []).length
+      ? '<div class="subs">' +
+        w.subs.map(function (x) { return '<div class="sub"><h4 class="sub-title">' + esc(x.title) + "</h4><p>" + esc(x.text) + "</p></div>"; }).join("") +
+        "</div>"
+      : "";
+    var links = (w.links || []).length
+      ? '<ul class="case-links" aria-label="' + esc(c.ui.links) + '">' +
         w.links.map(function (l) { return "<li>" + ext(c, l.url, l.label) + verify(l) + "</li>"; }).join("") +
         "</ul>"
       : "";
     return (
-      '<li class="case" id="case-' + esc(w.id) + '">' + verify(w) +
-      '<h3 class="case-title">' + esc(w.title) + "</h3>" +
-      '<p class="case-context">' + esc(w.context) + "</p>" +
-      '<p class="chip-result">' + arrows(c, esc(w.chip)) + "</p>" +
-      '<div class="case-body">' + parts + "</div>" +
-      links +
-      "</li>"
+      '<article class="project reveal" id="case-' + esc(w.id) + '">' + verify(w) +
+      '<div class="project-main">' +
+      '<p class="label project-name"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(w.name) + "</p>" +
+      '<h3 class="project-headline">' + esc(w.headline) + "</h3>" +
+      '<p class="project-tags">' + esc(w.tags) + "</p>" +
+      w.paragraphs.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
+      subs + links +
+      "</div>" +
+      (lists ? '<div class="project-side">' + lists + "</div>" : "") +
+      "</article>"
     );
   }
 
   function work(c) {
     return (
-      '<section id="work" class="section reveal" aria-labelledby="work-h"><div class="wrap">' +
+      '<section id="work" class="section" aria-labelledby="work-h"><div class="wrap">' +
       heading("work-h", c.ui.sec.work) +
-      '<ul class="cases">' + c.work.map(function (w) { return workCard(c, w); }).join("") + "</ul>" +
+      '<div class="projects">' + c.work.map(function (w) { return project(c, w); }).join("") + "</div>" +
       "</div></section>"
+    );
+  }
+
+  function how(c) {
+    return (
+      '<section id="how" class="section reveal" aria-labelledby="how-h"><div class="wrap">' +
+      heading("how-h", c.ui.sec.how) +
+      '<ol class="how">' +
+      c.how
+        .map(function (h, i) {
+          return (
+            '<li class="how-item"><span class="how-n label" aria-hidden="true">0' + (i + 1) + "</span>" +
+            '<h3 class="how-title">' + esc(h.title) + "</h3><p>" + esc(h.text) + "</p></li>"
+          );
+        })
+        .join("") +
+      "</ol></div></section>"
     );
   }
 
@@ -199,9 +244,10 @@
         .map(function (t) {
           return (
             '<li class="case">' +
-            '<h3 class="case-title">' + esc(t.title) + "</h3>" +
-            '<p class="case-context"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + (t.note ? ". " + esc(t.note) : "") + "</p>" +
             '<p class="chip-result">' + esc(t.date) + "</p>" +
+            '<h3 class="case-title">' + esc(t.title) + "</h3>" +
+            '<p class="case-context"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + "</p>" +
+            '<p class="case-desc">' + esc(t.text) + "</p>" +
             "</li>"
           );
         })
@@ -210,8 +256,33 @@
     );
   }
 
+  function about(c) {
+    return (
+      '<section id="about" class="section reveal" aria-labelledby="about-h"><div class="wrap about">' +
+      heading("about-h", c.ui.sec.about) +
+      '<div class="about-text">' + c.about.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
+      "</div></section>"
+    );
+  }
+
+  function contact(c) {
+    var p = c.person;
+    return (
+      '<section id="contact" class="contact reveal" aria-labelledby="contact-h"><div class="wrap"><div class="contact-card">' +
+      heading("contact-h", c.contact.heading, "h-display") +
+      '<p class="contact-text">' + esc(c.contact.text) + "</p>" +
+      '<p class="label contact-place">' + esc(c.contact.location) + "</p>" +
+      '<ul class="contact-links">' +
+      "<li>" + ext(c, p.linkedin, c.ui.contact.linkedin, "btn btn-ghost") + "</li>" +
+      "<li>" + ext(c, c.contact.github, c.ui.contact.github, "btn btn-ghost") + "<!-- VERIFY --></li>" +
+      '<li><a class="btn btn-ghost" href="mailto:' + esc(p.email) + '">' + esc(c.ui.contact.email) + "</a></li>" +
+      '<li><a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a></li>" +
+      "</ul></div></div></section>"
+    );
+  }
+
   function renderMain(c) {
-    return [hero, work, experience, toolbox, talks]
+    return [hero, results, work, how, experience, talks, about, toolbox, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }

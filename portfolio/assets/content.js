@@ -15,7 +15,7 @@ window.CONTENT = {
       lang: "en",
       locale: "en-GB",
       ogLocale: "en_GB",
-      title: "Jakub Riedl · Product & Growth Manager",
+      title: "Jakub Riedl · Product, growth & technology",
       description:
         "Product and growth manager from Prague. Four years of building digital products, CRM and online customer journeys for Czech sports events like Jizerská 50 and Běhej lesy.",
       ogImage: "assets/og-en.png",
@@ -28,6 +28,7 @@ window.CONTENT = {
       nav: {
         label: "Main",
         home: "JR, Jakub Riedl, back to top",
+        about: "About",
         work: "Work",
         experience: "Experience",
         talks: "Talks",
@@ -35,32 +36,42 @@ window.CONTENT = {
         menu: "Menu",
         close: "Close"
       },
-      lang: { label: "Language", en: "English", cs: "Czech" },
+      lang: {
+        label: "Language",
+        en: "English",
+        cs: "Czech"
+      },
       sec: {
-        glance: "At a glance",
-        looking: "What I'm looking for",
-        work: "Selected work",
-        toolbox: "Toolbox",
-        talks: "Talks and workshops",
+        results: "Selected results",
+        work: "Selected projects",
+        how: "How I work",
+        about: "About me",
+        toolbox: "Tools and technologies",
+        talks: "Speaking and workshops",
+        looking: "What I'm looking for"
       },
-      card: {
-        context: "Context",
-        did: "What I did",
-        result: "What came out of it",
-        links: "Links",
-        more: "Read more",
-        less: "Show less"
+      links: "Links",
+      cv: {
+        download: "Download CV"
       },
-      cv: { download: "Download CV" },
-      hero: { contact: "Get in touch", photoAlt: "Portrait of Jakub Riedl" },
-      exp: { now: "now" },
+      hero: {
+        contact: "Get in touch",
+        photoAlt: "Portrait of Jakub Riedl"
+      },
+      exp: {
+        now: "now"
+      },
       contact: {
         email: "E-mail",
-        linkedin: "LinkedIn"
+        linkedin: "LinkedIn",
+        github: "GitHub"
       },
       newTab: "opens in a new tab",
       to: "to",
-      footer: { updated: "Last updated", city: "Prague" }
+      footer: {
+        updated: "Last updated",
+        city: "Prague"
+      }
     },
 
     person: {
@@ -74,130 +85,361 @@ window.CONTENT = {
     },
 
     hero: {
+      tagline: "Product, growth & technology.",
       intro: [
-        "I build digital products people come back to.",
-        "For the last four years I ran product, data and growth at RAUL, the agency behind Jizerská 50 and Běhej lesy."
+        "Four years of building digital products, improving customer journeys and leading a team across eight sports projects.",
+        "Now looking to get closer to product development, data and technology."
       ],
-      looking:
-        "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work. If it helps, I can start right away."
+      looking: "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work. If it helps, I can start right away."
     },
+
+    results: [
+      {
+        num: "+28%",
+        title: "Revenue growth",
+        text: "Year-on-year revenue growth in 2025, supported by CRM, retention and customer journey improvements."
+      },
+      {
+        num: "13 → 4",
+        title: "Registration steps",
+        text: "Simplifying race registration while preserving existing customer accounts and historical results."
+      },
+      {
+        num: "+18%",
+        title: "Organic traffic",
+        text: "Year-on-year growth across project websites in 2025."
+      },
+      {
+        num: "50",
+        title: "Internal users",
+        text: "Company-wide adoption of a new project management tool."
+      },
+      {
+        num: "8",
+        title: "Sports projects",
+        text: "Product development, customer experience and digital operations across eight sports projects."
+      },
+      {
+        num: "4",
+        title: "Team members",
+        text: "Founded and led a team covering product, data and marketing."
+      }
+    ],
 
     work: [
       {
         id: "sportid",
-        title: "SportID: registration and customer platform",
-        context: "RAUL's own registration platform behind Jizerská 50, Běhej lesy, Road Classics and Behaj lesmi.",
-        chip: "13 → 4 registration steps",
-        body: {
-          context:
-            "Unlike an e-shop, we had to make sure a runner never creates a second account. Their results from previous years have to stay under one profile, together with the accounts linked to their relatives.",
-          did:
-            "I owned the backlog, priorities and features of SportID and worked with an external development team. I wrote the specs for new features and checked every change with users and in the data. What I enjoyed most was finding the places where people drop out of the registration and removing them one by one.",
-          result: "We cut the registration from 13 steps to 4."
-        },
+        name: "SportID",
+        headline: "Making race registration simpler",
+        tags: "Product management · UX · CRM · Growth",
+        paragraphs: [
+          "SportID is a registration and customer platform behind some of the largest Czech sporting events, including Jizerská 50, Běhej lesy, Road Classics and Behaj lesmi.",
+          "I was responsible for the product roadmap, backlog, user experience and coordination of external development.",
+          "The challenge was to simplify registration without losing historical race results, creating duplicate customer accounts or breaking existing family account connections.",
+          "We reduced registration from 13 steps to 4. Alongside product development, we gradually rebuilt the customer journey around CRM, automation, retention and customer data.",
+          "These improvements contributed to 28% year-on-year revenue growth in 2025. We also increased customer retention and reduced promotion costs."
+        ],
+        lists: [
+          {
+            label: "My role",
+            items: [
+              "Product roadmap and backlog prioritisation",
+              "Customer journey and UX improvements",
+              "Development requirements and coordination",
+              "Customer feedback, data analysis and validation",
+              "CRM and lifecycle automation"
+            ]
+          },
+          {
+            label: "Key results",
+            items: [
+              "Registration reduced from 13 steps to 4",
+              "Contribution to 28% year-on-year revenue growth",
+              "Higher customer retention",
+              "Lower promotion costs"
+            ]
+          }
+        ],
         links: [
-          { label: "SportID", url: "https://sportid.online" },
-          { label: "Jizerská 50", url: "https://www.jiz50.cz", verify: true },
-          { label: "Běhej lesy", url: "https://behejlesy.cz" },
-          { label: "Behaj lesmi", url: "https://behajlesmi.sk", verify: true },
-          { label: "Road Classics", url: "https://sportid.online/en/lp_roadclassics/p55", verify: true }
+          {
+            label: "SportID",
+            url: "https://sportid.online"
+          },
+          {
+            label: "Jizerská 50",
+            url: "https://www.jiz50.cz",
+            verify: true
+          },
+          {
+            label: "Běhej lesy",
+            url: "https://behejlesy.cz"
+          },
+          {
+            label: "Behaj lesmi",
+            url: "https://behajlesmi.sk",
+            verify: true
+          },
+          {
+            label: "Road Classics",
+            url: "https://sportid.online/en/lp_roadclassics/p55",
+            verify: true
+          }
+        ]
+      },
+      {
+        id: "raulplus",
+        name: "RAUL+",
+        headline: "From an idea to a paid B2B product",
+        tags: "Product development · Gamification · B2B",
+        paragraphs: [
+          "RAUL+ turns physical activity into virtual challenges for companies using Strava data, gamification and automated communication.",
+          "Employees compete individually or in teams through challenges based on distance, time, points or calories. The experience combines the product itself with email communication, company marketing and live events.",
+          "Working with one developer, I took the product from its initial concept to paying customers, including Metrostav, Grant Thornton and the Czech Paralympic Committee.",
+          "One of our deployments involved 400 Metrostav employees."
+        ],
+        lists: [
+          {
+            label: "My role",
+            items: [
+              "Product concept and business model",
+              "Definition of challenge mechanics",
+              "Product requirements and development priorities",
+              "Customer onboarding and communication",
+              "Product delivery and evaluation"
+            ]
+          },
+          {
+            label: "Key results",
+            items: [
+              "Product developed from concept to commercial use",
+              "Multiple paying B2B clients",
+              "400 employees participating in a single company challenge",
+              "Product delivered with one developer"
+            ]
+          }
+        ],
+        links: [
+          {
+            label: "Para(re)start",
+            url: "https://paralympic.cz/pararestart/"
+          }
         ]
       },
       {
         id: "journey",
-        title: "The online runner journey",
-        context: "What a runner gets on their phone before, during and after a race.",
-        chip: "+1,800 returning runners",
-        body: {
-          context: "A race doesn't end at the finish line.",
-          did:
-            "Before the start the runner gets an SMS. During the race they follow live results. After the finish an analysis of their run from Generali Investments lands on their phone. Along the way they collect points in the loyalty programme and get a push notification when a partner's gift is waiting. At Běhej lesy we built this on PassMachine wallet cards and SmartEmailing. At Jizerská 50 it runs through the mobile app.",
-          result:
-            "Year on year, 1,800 more runners registered again. I presented the Běhej lesy case on the SmartEmailing stage at Czech Online Expo 2026."
-        },
-        note: { text: "About 12% of SportID revenue came straight from email.", verify: true },
+        name: "CRM & Customer Journey",
+        headline: "Building a customer journey beyond checkout",
+        tags: "CRM · Automation · Retention · Loyalty",
+        paragraphs: [
+          "Race registration is only the beginning of the customer journey.",
+          "Over four years, we connected email, SMS, mobile apps, race results, digital cards and loyalty programmes into an experience that extended beyond the event itself.",
+          "Before the race, participants receive relevant information. During the event, they can follow live results. Afterwards, they receive personalised performance analysis and continue collecting benefits through loyalty programmes.",
+          "The goal was to bring participants back, reduce dependence on paid acquisition and create new opportunities for commercial partners."
+        ],
+        lists: [
+          {
+            label: "My role",
+            items: [
+              "Customer journey strategy",
+              "CRM development and lifecycle automation",
+              "Customer segmentation and data-driven communication",
+              "Loyalty programmes and partner integrations",
+              "Coordination across product, marketing and development"
+            ]
+          },
+          {
+            label: "Key results",
+            items: [
+              "Higher customer retention",
+              "Reduced dependence on paid acquisition",
+              "Contribution to 28% year-on-year revenue growth",
+              "Connected customer experience across multiple channels"
+            ]
+          }
+        ],
         links: [
-          { label: "SportID", url: "https://sportid.online" },
-          { label: "Běhej lesy", url: "https://behejlesy.cz" }
+          {
+            label: "SportID",
+            url: "https://sportid.online"
+          },
+          {
+            label: "Běhej lesy",
+            url: "https://behejlesy.cz"
+          }
         ]
       },
       {
-        id: "crm",
-        title: "CRM and lifecycle automation",
-        context: "Four years of CRM on top of SportID.",
-        chip: "+28% revenue in 2025",
-        body: {
-          did:
-            "I spent four years building CRM and lifecycle automation for SportID. We made decisions from data and kept testing hypotheses, mostly through email A/B tests.",
-          result:
-            "In 2025 this contributed to 28% year-on-year revenue growth, thanks to higher retention and lower promotion costs."
-        },
+        id: "partners",
+        name: "Partner Activations",
+        headline: "Using partnerships to fund product development",
+        tags: "Product development · Partnerships · Monetisation",
+        verify: true,
+        paragraphs: [
+          "Commercial partnerships were not limited to advertising space. We used them to develop features that brought value to participants while creating new opportunities for partners.",
+          "Examples included a loyalty programme with ČSOB, personalised post-race performance analysis with Generali Investments and payment discounts for Mastercard cardholders.",
+          "These partnerships helped co-finance product development and made commercial activations a useful part of the customer experience. In 2026 we ran five partner activations."
+        ],
+        lists: [
+          {
+            label: "My role",
+            items: [
+              "Identifying opportunities for product-based activations",
+              "Developing concepts with commercial partners",
+              "Defining product requirements and budgets",
+              "Coordinating development and implementation",
+              "Evaluating activation performance"
+            ]
+          },
+          {
+            label: "Selected activations",
+            items: [
+              "ČSOB loyalty programme",
+              "Generali Investments personalised race analysis",
+              "Mastercard payment gateway discount",
+              "Digital loyalty cards and partner rewards"
+            ]
+          }
+        ],
         links: []
       },
       {
-        id: "raulplus",
-        title: "RAUL+: corporate challenges on Strava data",
-        context: "A B2B product from the first idea to paying clients.",
-        chip: "400 employees in the first challenge",
-        body: {
-          did:
-            "I built a B2B product for corporate challenges on Strava data, with one developer. We took it from an idea to paying clients.",
-          result:
-            "Metrostav ran it for 400 employees, followed by Grant Thornton and the Czech Paralympic Committee. In the Para(re)start challenge in 2026, 162 people from partner companies covered almost 30,000 km and raised 215,000 CZK for para sport."
-        },
-        verify: true,
-        links: [{ label: "Para(re)start", url: "https://paralympic.cz/pararestart/" }]
+        id: "tools",
+        name: "Internal Tools & Automation",
+        headline: "Getting people to actually use new tools",
+        tags: "Implementation · Adoption · Process automation",
+        paragraphs: [
+          "Introducing a new tool is easy. Changing how people work is the difficult part.",
+          "I led the implementation and adoption of Freelo for project management, SmartEmailing for customer communication and Raynet for sales and CRM.",
+          "My work included platform selection, process design, workshops, automation and ongoing support.",
+          "The objective was not simply to introduce new software, but to reduce unnecessary manual work and improve how teams collaborate."
+        ],
+        subs: [
+          {
+            title: "Freelo – Project management",
+            text: "Introduced a company-wide project management tool for approximately 50 colleagues. Defined processes, organised workshops and supported individual teams in adopting the tool."
+          },
+          {
+            title: "SmartEmailing – Marketing automation",
+            text: "Developed customer communication, automation and segmentation. Helped the marketing team use customer data more effectively and reduce dependence on paid promotion."
+          },
+          {
+            title: "Raynet – Sales & CRM",
+            text: "Led the implementation of a new business CRM, including sales processes, automation, user onboarding and ongoing support."
+          }
+        ],
+        lists: [
+          {
+            label: "My role",
+            items: [
+              "Platform evaluation and selection",
+              "Process design and implementation",
+              "Workshops and internal consulting",
+              "Automation and integration",
+              "Long-term adoption and improvement"
+            ]
+          }
+        ],
+        links: []
       },
       {
         id: "ai",
-        title: "AI and MCP in daily work",
-        context: "Business tools connected to Claude.",
-        chip: "Several tools on MCP",
-        body: {
-          did:
-            "I use Claude Code and ChatGPT for research, specs, workflows, data analysis, artifact creation and prototyping. I connected SmartEmailing, Freelo, Raynet, GA4 and Search Console to Claude through MCP for workflows and data.",
-          result: "Dashboards for management, projects and PR, built on top of those connections."
-        },
+        name: "AI & MCP",
+        headline: "Making business data easier to work with",
+        tags: "Claude Code · MCP · Analytics · Prototyping",
+        paragraphs: [
+          "I've been exploring how AI can reduce the time between asking a business question and getting a useful answer.",
+          "By connecting business tools through MCP, I use Claude to work with data, build dashboards, prototype solutions and explore ideas without relying on development resources for every initial iteration.",
+          "I've connected SmartEmailing, Freelo, Raynet, GA4 and Search Console to Claude and used their data to create dashboards for management, project teams and marketing.",
+          "I also use Claude Code for prototyping and testing ideas before turning them into development requirements."
+        ],
+        lists: [
+          {
+            label: "Areas of interest",
+            items: [
+              "AI-assisted product discovery",
+              "MCP integrations",
+              "Business intelligence and dashboards",
+              "Rapid prototyping",
+              "Workflow automation",
+              "Data analysis",
+              "Artifact creation",
+              "AI-assisted development"
+            ]
+          }
+        ],
         links: []
       },
       {
-        id: "team",
-        title: "Building the digital team",
-        context: "From founding the department to handing it over.",
-        chip: "4 people · 8 projects",
-        body: {
-          context:
-            "We supported PR and marketing and prioritised requests from management, project teams and customer support.",
-          did:
-            "I founded RAUL's digital department and led a four-person team for product, data and marketing across eight projects, in an agile way. I introduced Freelo, SmartEmailing and Raynet across 50 colleagues."
-        },
-        links: []
-      },
-      {
-        id: "partners",
-        title: "Partnerships that fund the product",
-        context: "Partner activations that co-financed development.",
-        chip: "5 partner activations in 2026",
-        body: {
-          context: "Partner activations helped pay for product development.",
-          result:
-            "A loyalty programme with ČSOB, run analyses from Generali Investments, a payment gateway discount for Mastercard cardholders, plus projects with Direct pojišťovna and a Vinci Construction index."
-        },
-        verify: true,
-        links: []
+        id: "ecommerce",
+        name: "E-commerce & SEO",
+        headline: "Understanding products from the customer's side",
+        tags: "E-commerce · SEO · Analytics · Growth",
+        paragraphs: [
+          "Before moving into product development, I managed an e-commerce business on Shoptet, covering SEO, paid acquisition, analytics and online communication.",
+          "I'm currently helping develop Explorer Dog, a Czech e-commerce brand focused on dog beds and accessories.",
+          "Working directly with e-commerce platforms gives me a practical understanding of what merchants need, where existing tools create unnecessary friction and how technology can help them grow.",
+          "At RAUL, organic traffic was also one of my team's KPIs. In 2025, organic traffic across project websites increased by 18% year on year."
+        ],
+        lists: [
+          {
+            label: "Areas of experience",
+            items: [
+              "E-commerce and customer experience",
+              "SEO and technical SEO",
+              "Google Analytics and Search Console",
+              "Conversion optimisation",
+              "Customer acquisition and retention",
+              "Marketing automation"
+            ]
+          }
+        ],
+        links: [
+          {
+            label: "Explorer Dog",
+            url: "https://www.theexplorerdog.com/"
+          }
+        ]
       },
       {
         id: "sportinart",
-        title: "Sport in Art e-shop and magazine",
-        context: "An e-shop and magazine for sport-themed art.",
-        chip: "Same playbook as SportID",
-        body: {
-          context: "Sport in Art is a platform for sport-themed art, with exhibitions, a magazine and an e-shop.",
-          did:
-            "I ran the product side of the e-shop the same way as SportID, with the agency Involve as the development partner."
-        },
-        links: [{ label: "Sport in Art", url: "https://sportin.art/" }]
+        name: "Sport in Art",
+        headline: "An e-shop and magazine for sport-themed art",
+        tags: "Product · E-commerce",
+        paragraphs: [
+          "Sport in Art is a platform for sport-themed art, with exhibitions, a magazine and an e-shop.",
+          "I ran the product side of the e-shop the same way as SportID, with the agency Involve as the development partner."
+        ],
+        lists: [],
+        links: [
+          {
+            label: "Sport in Art",
+            url: "https://sportin.art/"
+          }
+        ]
+      }
+    ],
+
+    how: [
+      {
+        title: "Understand the problem first",
+        text: "I prefer to understand why something needs to change before deciding what to build. Customer feedback, data and business requirements help me separate actual problems from individual requests."
       },
+      {
+        title: "Prioritise by impact",
+        text: "Working across eight projects taught me that not everything can be a priority. I focus on changes that have the greatest potential impact and explain why other requests need to wait."
+      },
+      {
+        title: "Work closely with development",
+        text: "I translate customer and business needs into clear requirements, discuss possible solutions with developers and stay involved throughout delivery."
+      },
+      {
+        title: "Test and improve",
+        text: "I use data, customer feedback and experimentation to evaluate changes. Shipping a feature is not the end of the process."
+      },
+      {
+        title: "Build with available resources",
+        text: "I enjoy working in small teams where people take responsibility, make decisions and find practical solutions without unnecessary complexity."
+      }
     ],
 
     experience: [
@@ -242,12 +484,33 @@ window.CONTENT = {
     ],
 
     toolbox: [
-      { group: "AI", tools: ["Claude Code", "ChatGPT", "MCP"] },
-      { group: "Data", tools: ["GA4", "GTM", "Google Search Console", "SQL (for reports)"] },
-      { group: "CRM and e-mail", tools: ["SmartEmailing", "Raynet", "PassMachine"] },
-      { group: "Projects", tools: ["Freelo", "Asana", "Trello"] },
-      { group: "E-commerce", tools: ["Shoptet"] },
-      { group: "Design", tools: ["Photoshop", "Illustrator", "Adobe XD"] }
+      {
+        group: "AI & Prototyping",
+        tools: ["Claude Code", "ChatGPT", "MCP", "Visual Studio Code", "GitHub"]
+      },
+      {
+        group: "Product & Project Management",
+        tools: ["Freelo", "Asana", "Trello"]
+      },
+      {
+        group: "Data & Analytics",
+        tools: [
+          "Google Analytics 4",
+          "Google Tag Manager",
+          "Google Search Console",
+          "SQL (for reports)",
+          "Power BI",
+          "Looker Studio"
+        ]
+      },
+      {
+        group: "CRM & Automation",
+        tools: ["SmartEmailing", "Raynet", "PassMachine"]
+      },
+      {
+        group: "E-commerce",
+        tools: ["Shoptet"]
+      }
     ],
 
     talks: [
@@ -255,17 +518,31 @@ window.CONTENT = {
         event: "Czech Online Expo 2026",
         venue: "SmartEmailing Stage, Prague",
         date: "February 2026",
-        title: "How we designed the running experience from the inbox to the finish line",
-        note: "The Běhej lesy customer journey."
+        title: "From inbox to finish line: Designing the runner's customer journey",
+        text: "A presentation about how CRM, automation, customer data and communication can work together to create a better customer experience across sporting events."
       },
       {
         event: "Freelo",
         venue: "Public online workshop",
         date: "2026",
-        title: "How to introduce a new project tool and succeed",
-        note: ""
+        title: "How to introduce a new project management tool and succeed",
+        text: "Practical experience with implementing a project management tool across a company, changing established processes and helping teams adopt new ways of working."
       }
-    ]
+    ],
+
+    about: [
+      "My path to product wasn't straightforward. I studied sports management, moved into e-commerce and marketing, and gradually found myself working closer to technology and product development.",
+      "What I enjoy about bouldering is finding a route that isn't obvious at first. Work is similar. Understanding the problem, figuring out the individual steps and finding a solution that works.",
+      "I like working with data, experimenting with ideas and seeing how decisions translate into actual results.",
+      "After four years of building a team and working across multiple projects, I want to focus more deeply on product development, understand its users and get closer to technology."
+    ],
+
+    contact: {
+      heading: "Let's talk",
+      text: "I'm interested in product roles where I can work closely with development, understand customer problems, make decisions based on data and see ideas turn into working products.",
+      location: "Based in Prague, Czech Republic.",
+      github: "https://github.com/riedljakub-lab"
+    }
   },
 
   cs: {
@@ -273,7 +550,7 @@ window.CONTENT = {
       lang: "cs",
       locale: "cs-CZ",
       ogLocale: "cs_CZ",
-      title: "Jakub Riedl · Product & Growth Manager",
+      title: "Jakub Riedl · Produkt, growth a technologie",
       description:
         "Product a growth manager z Prahy. Čtyři roky jsem budoval digitální produkty, CRM a online zákaznickou cestu pro české sportovní akce jako Jizerská 50 nebo Běhej lesy.",
       ogImage: "assets/og-cs.png",
@@ -286,6 +563,7 @@ window.CONTENT = {
       nav: {
         label: "Hlavní",
         home: "JR, Jakub Riedl, zpět nahoru",
+        about: "O mně",
         work: "Projekty",
         experience: "Zkušenosti",
         talks: "Přednášky",
@@ -293,32 +571,42 @@ window.CONTENT = {
         menu: "Menu",
         close: "Zavřít"
       },
-      lang: { label: "Jazyk", en: "Angličtina", cs: "Čeština" },
+      lang: {
+        label: "Jazyk",
+        en: "Angličtina",
+        cs: "Čeština"
+      },
       sec: {
-        glance: "V kostce",
-        looking: "Co hledám",
+        results: "Vybrané výsledky",
         work: "Vybrané projekty",
-        toolbox: "Nástroje",
+        how: "Jak pracuji",
+        about: "O mně",
+        toolbox: "Nástroje a technologie",
         talks: "Přednášky a workshopy",
+        looking: "Co hledám"
       },
-      card: {
-        context: "Kontext",
-        did: "Co jsem dělal",
-        result: "Co z toho vzešlo",
-        links: "Odkazy",
-        more: "Více",
-        less: "Méně"
+      links: "Odkazy",
+      cv: {
+        download: "Stáhnout CV"
       },
-      cv: { download: "Stáhnout CV" },
-      hero: { contact: "Napište mi", photoAlt: "Portrét Jakuba Riedla" },
-      exp: { now: "dosud" },
+      hero: {
+        contact: "Napište mi",
+        photoAlt: "Portrét Jakuba Riedla"
+      },
+      exp: {
+        now: "dosud"
+      },
       contact: {
         email: "E-mail",
-        linkedin: "LinkedIn"
+        linkedin: "LinkedIn",
+        github: "GitHub"
       },
       newTab: "otevře se v novém panelu",
       to: "na",
-      footer: { updated: "Naposledy aktualizováno", city: "Praha" }
+      footer: {
+        updated: "Naposledy aktualizováno",
+        city: "Praha"
+      }
     },
 
     person: {
@@ -332,129 +620,361 @@ window.CONTENT = {
     },
 
     hero: {
+      tagline: "Produkt, growth a technologie.",
       intro: [
-        "Stavím digitální produkty, ke kterým se lidé vracejí.",
-        "Poslední čtyři roky jsem v RAULu, agentuře za Jizerskou 50 nebo Běhej lesy, vedl produkt, data a růst."
+        "Čtyři roky jsem budoval digitální produkty, zlepšoval zákaznickou cestu a vedl tým napříč osmi sportovními projekty.",
+        "Teď se chci víc přiblížit vývoji produktu, datům a technologiím."
       ],
-      looking:
-        "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce. A kdyby se to hodilo, můžu začít hned."
+      looking: "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce. A kdyby se to hodilo, můžu začít hned."
     },
+
+    results: [
+      {
+        num: "+28\u00a0%",
+        title: "Růst tržeb",
+        text: "Meziroční růst tržeb v roce 2025, ke kterému přispěla práce s CRM, retencí a zlepšování zákaznické cesty."
+      },
+      {
+        num: "13 → 4",
+        title: "Kroků registrace",
+        text: "Zjednodušení registrace na závod při zachování stávajících zákaznických účtů a historických výsledků."
+      },
+      {
+        num: "+18\u00a0%",
+        title: "Organická návštěvnost",
+        text: "Meziroční růst napříč weby projektů v roce 2025."
+      },
+      {
+        num: "50",
+        title: "Interních uživatelů",
+        text: "Firemní zavedení nového nástroje pro řízení projektů."
+      },
+      {
+        num: "8",
+        title: "Sportovních projektů",
+        text: "Vývoj produktu, zákaznická zkušenost a digitální provoz napříč osmi sportovními projekty."
+      },
+      {
+        num: "4",
+        title: "Členové týmu",
+        text: "Založení a vedení týmu pro produkt, data a marketing."
+      }
+    ],
 
     work: [
       {
         id: "sportid",
-        title: "SportID: registrační a zákaznická platforma",
-        context: "Vlastní registrační platforma RAULu pro Jizerskou 50, Běhej lesy, Road Classics a Behaj lesmi.",
-        chip: "13 → 4 kroky registrace",
-        body: {
-          context:
-            "Na rozdíl od e-shopu jsme museli hlídat, aby si závodník nezaložil nový účet. Výsledky z předchozích ročníků mu musí zůstat pod jedním profilem i s propojenými účty příbuzných.",
-          did:
-            "Odpovídal jsem za backlog, priority a funkce SportID a spolupracoval s externím vývojovým týmem. Psal jsem zadání nových funkcí a každou změnu ověřoval s uživateli i v datech. Nejvíc mě bavilo hledat místa, kde lidé z registrace odpadají, a postupně je odstraňovat.",
-          result: "Registraci jsme zkrátili ze 13 kroků na 4."
-        },
+        name: "SportID",
+        headline: "Jak zjednodušit registraci na závod",
+        tags: "Produktový management · UX · CRM · Growth",
+        paragraphs: [
+          "SportID je registrační a zákaznická platforma, na které běží jedny z největších českých sportovních akcí, třeba Jizerská 50, Běhej lesy, Road Classics a Behaj lesmi.",
+          "Odpovídal jsem za produktovou roadmapu, backlog, uživatelskou zkušenost a koordinaci externího vývoje.",
+          "Úkolem bylo zjednodušit registraci tak, abychom nepřišli o historické výsledky závodníků, nevytvářeli duplicitní účty a nerozbili propojení rodinných účtů.",
+          "Registraci jsme zkrátili ze 13 kroků na 4. Souběžně s vývojem produktu jsme postupně přestavěli zákaznickou cestu kolem CRM, automatizace, retence a zákaznických dat.",
+          "Tato zlepšení přispěla k meziročnímu růstu tržeb o 28\u00a0% v roce 2025. Zvýšili jsme také retenci zákazníků a snížili náklady na propagaci."
+        ],
+        lists: [
+          {
+            label: "Moje role",
+            items: [
+              "Produktová roadmapa a priorizace backlogu",
+              "Zákaznická cesta a zlepšování UX",
+              "Zadání pro vývoj a koordinace",
+              "Zpětná vazba zákazníků, analýza dat a ověřování",
+              "CRM a lifecycle automatizace"
+            ]
+          },
+          {
+            label: "Klíčové výsledky",
+            items: [
+              "Registrace zkrácena ze 13 kroků na 4",
+              "Přispění k meziročnímu růstu tržeb o 28\u00a0%",
+              "Vyšší retence zákazníků",
+              "Nižší náklady na propagaci"
+            ]
+          }
+        ],
         links: [
-          { label: "SportID", url: "https://sportid.online" },
-          { label: "Jizerská 50", url: "https://www.jiz50.cz", verify: true },
-          { label: "Běhej lesy", url: "https://behejlesy.cz" },
-          { label: "Behaj lesmi", url: "https://behajlesmi.sk", verify: true },
-          { label: "Road Classics", url: "https://sportid.online/en/lp_roadclassics/p55", verify: true }
+          {
+            label: "SportID",
+            url: "https://sportid.online"
+          },
+          {
+            label: "Jizerská 50",
+            url: "https://www.jiz50.cz",
+            verify: true
+          },
+          {
+            label: "Běhej lesy",
+            url: "https://behejlesy.cz"
+          },
+          {
+            label: "Behaj lesmi",
+            url: "https://behajlesmi.sk",
+            verify: true
+          },
+          {
+            label: "Road Classics",
+            url: "https://sportid.online/en/lp_roadclassics/p55",
+            verify: true
+          }
+        ]
+      },
+      {
+        id: "raulplus",
+        name: "RAUL+",
+        headline: "Od nápadu k placenému B2B produktu",
+        tags: "Vývoj produktu · Gamifikace · B2B",
+        paragraphs: [
+          "RAUL+ mění pohyb ve virtuální výzvy pro firmy. Využívá data ze Stravy, gamifikaci a automatizovanou komunikaci.",
+          "Zaměstnanci soutěží jednotlivě nebo v týmech ve výzvách založených na vzdálenosti, čase, bodech nebo kaloriích. Zážitek propojuje samotný produkt s e-mailovou komunikací, firemním marketingem a akcemi naživo.",
+          "S jedním vývojářem jsem produkt dovedl od prvotního konceptu k platícím zákazníkům, mezi které patří Metrostav, Grant Thornton a Český paralympijský výbor.",
+          "Jedno z nasazení zahrnovalo 400 zaměstnanců Metrostavu."
+        ],
+        lists: [
+          {
+            label: "Moje role",
+            items: [
+              "Produktový koncept a obchodní model",
+              "Definice mechanik výzev",
+              "Požadavky na produkt a priority vývoje",
+              "Onboarding zákazníků a komunikace",
+              "Dodání a vyhodnocení produktu"
+            ]
+          },
+          {
+            label: "Klíčové výsledky",
+            items: [
+              "Produkt dovedený od konceptu ke komerčnímu využití",
+              "Několik platících B2B klientů",
+              "400 zaměstnanců v jediné firemní výzvě",
+              "Produkt dodaný s jedním vývojářem"
+            ]
+          }
+        ],
+        links: [
+          {
+            label: "Para(re)start",
+            url: "https://paralympic.cz/pararestart/"
+          }
         ]
       },
       {
         id: "journey",
-        title: "Online cesta závodníka",
-        context: "Co závodník dostává do mobilu před závodem, během něj a po něm.",
-        chip: "+1 800 vracejících se závodníků",
-        body: {
-          context: "Závod nekončí v cíli.",
-          did:
-            "Před startem závodníkovi přijde SMS, během závodu sleduje živé výsledky a po doběhu mu na mobil přijde analýza běhu od Generali Investments. Do toho sbírá body ve věrnostním programu a chodí mu push notifikace, když na něj čeká dárek od partnera. U Běhej lesy jsme to řešili přes karty PassMachine a SmartEmailing, u Jizerské 50 zase přes mobilní aplikaci.",
-          result:
-            "Meziročně se znovu přihlásilo o 1 800 závodníků víc. Případovou studii Běhej lesy jsem prezentoval na SmartEmailing Stage na Czech Online Expo 2026."
-        },
-        note: { text: "Zhruba 12 % tržeb SportID přišlo přímo z e-mailu.", verify: true },
+        name: "CRM a zákaznická cesta",
+        headline: "Zákaznická cesta, která nekončí u platby",
+        tags: "CRM · Automatizace · Retence · Věrnost",
+        paragraphs: [
+          "Registrace na závod je teprve začátek zákaznické cesty.",
+          "Za čtyři roky jsme propojili e-mail, SMS, mobilní aplikace, výsledky závodů, digitální karty a věrnostní programy do zážitku, který přesahuje samotnou akci.",
+          "Před závodem dostávají účastníci užitečné informace. Během akce sledují živé výsledky. Po doběhu jim přijde personalizovaná analýza výkonu a další výhody sbírají ve věrnostních programech.",
+          "Cílem bylo přivést účastníky zpátky, snížit závislost na placené akvizici a otevřít nové příležitosti pro komerční partnery."
+        ],
+        lists: [
+          {
+            label: "Moje role",
+            items: [
+              "Strategie zákaznické cesty",
+              "Rozvoj CRM a lifecycle automatizace",
+              "Segmentace zákazníků a komunikace postavená na datech",
+              "Věrnostní programy a integrace partnerů",
+              "Koordinace napříč produktem, marketingem a vývojem"
+            ]
+          },
+          {
+            label: "Klíčové výsledky",
+            items: [
+              "Vyšší retence zákazníků",
+              "Nižší závislost na placené akvizici",
+              "Přispění k meziročnímu růstu tržeb o 28\u00a0%",
+              "Propojená zákaznická zkušenost napříč kanály"
+            ]
+          }
+        ],
         links: [
-          { label: "SportID", url: "https://sportid.online" },
-          { label: "Běhej lesy", url: "https://behejlesy.cz" }
+          {
+            label: "SportID",
+            url: "https://sportid.online"
+          },
+          {
+            label: "Běhej lesy",
+            url: "https://behejlesy.cz"
+          }
         ]
       },
       {
-        id: "crm",
-        title: "CRM a lifecycle automatizace",
-        context: "Čtyři roky CRM nad SportID.",
-        chip: "+28 % tržeb v roce 2025",
-        body: {
-          did:
-            "Čtyři roky jsem rozvíjel CRM a lifecycle automatizaci SportID. Rozhodovali jsme podle dat a průběžně testovali hypotézy, hlavně v e-mailových A/B testech.",
-          result:
-            "V roce 2025 to přispělo k meziročnímu růstu tržeb o 28 % díky vyšší retenci a nižším nákladům na propagaci."
-        },
+        id: "partners",
+        name: "Partnerské aktivace",
+        headline: "Partnerství, která financují vývoj produktu",
+        tags: "Vývoj produktu · Partnerství · Monetizace",
+        verify: true,
+        paragraphs: [
+          "Komerční partnerství nebyla jen o reklamním prostoru. Využívali jsme je k vývoji funkcí, které přinášely hodnotu účastníkům a zároveň otevíraly nové příležitosti partnerům.",
+          "Příkladem je věrnostní program s ČSOB, personalizovaná analýza výkonu po závodě s Generali Investments a slevy při platbě pro držitele karet Mastercard.",
+          "Tato partnerství pomohla spolufinancovat vývoj produktu a z komerčních aktivací udělala užitečnou součást zákaznické zkušenosti. V roce 2026 jsme udělali pět partnerských aktivací."
+        ],
+        lists: [
+          {
+            label: "Moje role",
+            items: [
+              "Hledání příležitostí pro aktivace postavené na produktu",
+              "Příprava konceptů s komerčními partnery",
+              "Definice požadavků na produkt a rozpočtů",
+              "Koordinace vývoje a nasazení",
+              "Vyhodnocení výkonu aktivací"
+            ]
+          },
+          {
+            label: "Vybrané aktivace",
+            items: [
+              "Věrnostní program ČSOB",
+              "Personalizovaná analýza závodu s Generali Investments",
+              "Sleva na platební bráně pro držitele karet Mastercard",
+              "Digitální věrnostní karty a partnerské odměny"
+            ]
+          }
+        ],
         links: []
       },
       {
-        id: "raulplus",
-        title: "RAUL+: firemní výzvy nad daty ze Stravy",
-        context: "B2B produkt od prvního nápadu po platící klienty.",
-        chip: "400 zaměstnanců v první výzvě",
-        body: {
-          did:
-            "S jedním vývojářem jsem postavil B2B produkt pro firemní výzvy nad daty ze Stravy. Od nápadu jsme ho dovedli k platícím klientům.",
-          result:
-            "Metrostav ho spustil pro 400 zaměstnanců, pak přišly Grant Thornton a Český paralympijský výbor. Ve výzvě Para(re)start v roce 2026 urazilo 162 lidí z partnerských firem téměř 30 000 km a vybralo 215 000 Kč pro parasport."
-        },
-        verify: true,
-        links: [{ label: "Para(re)start", url: "https://paralympic.cz/pararestart/" }]
+        id: "tools",
+        name: "Interní nástroje a automatizace",
+        headline: "Jak dostat lidi k tomu, aby nové nástroje opravdu používali",
+        tags: "Implementace · Adopce · Automatizace procesů",
+        paragraphs: [
+          "Zavést nový nástroj je snadné. Těžké je změnit, jak lidé pracují.",
+          "Vedl jsem zavedení a adopci Freela pro řízení projektů, SmartEmailingu pro komunikaci se zákazníky a Raynetu pro obchod a CRM.",
+          "Moje práce zahrnovala výběr platforem, návrh procesů, workshopy, automatizace a průběžnou podporu.",
+          "Cílem nebylo jen zavést nový software, ale omezit zbytečnou ruční práci a zlepšit spolupráci týmů."
+        ],
+        subs: [
+          {
+            title: "Freelo – řízení projektů",
+            text: "Zavedení firemního nástroje pro řízení projektů pro zhruba 50 kolegů. Nastavil jsem procesy, vedl workshopy a podporoval jednotlivé týmy při přechodu na nový nástroj."
+          },
+          {
+            title: "SmartEmailing – marketingová automatizace",
+            text: "Rozvoj komunikace se zákazníky, automatizací a segmentace. Pomohl jsem marketingovému týmu efektivněji pracovat se zákaznickými daty a snížit závislost na placené propagaci."
+          },
+          {
+            title: "Raynet – obchod a CRM",
+            text: "Vedl jsem zavedení nového obchodního CRM včetně obchodních procesů, automatizace, onboardingu uživatelů a průběžné podpory."
+          }
+        ],
+        lists: [
+          {
+            label: "Moje role",
+            items: [
+              "Hodnocení a výběr platforem",
+              "Návrh a zavedení procesů",
+              "Workshopy a interní konzultace",
+              "Automatizace a integrace",
+              "Dlouhodobá adopce a zlepšování"
+            ]
+          }
+        ],
+        links: []
       },
       {
         id: "ai",
-        title: "AI a MCP v každodenní práci",
-        context: "Firemní nástroje napojené na Claude.",
-        chip: "Několik nástrojů přes MCP",
-        body: {
-          did:
-            "Claude Code a ChatGPT používám na research, zadání, workflows, datovou analýzu, tvorbu artefaktů a prototypování. SmartEmailing, Freelo, Raynet, GA4 a Search Console jsem přes MCP napojil na Claude pro workflows a data.",
-          result: "Dashboardy pro management, projekty a PR postavené nad těmito napojeními."
-        },
+        name: "AI a MCP",
+        headline: "Jak usnadnit práci s firemními daty",
+        tags: "Claude Code · MCP · Analytika · Prototypování",
+        paragraphs: [
+          "Zkoumám, jak může AI zkrátit cestu mezi obchodní otázkou a užitečnou odpovědí.",
+          "Díky napojení firemních nástrojů přes MCP pracuji v Claudovi s daty, stavím dashboardy, prototypuji řešení a zkouším nápady, aniž bych u každé první iterace potřeboval vývojáře.",
+          "Ke Claudovi jsem připojil SmartEmailing, Freelo, Raynet, GA4 a Search Console a z jejich dat postavil dashboardy pro management, projektové týmy a marketing.",
+          "Claude Code používám také k prototypování a testování nápadů dřív, než z nich udělám zadání pro vývoj."
+        ],
+        lists: [
+          {
+            label: "Oblasti zájmu",
+            items: [
+              "Produktový discovery s podporou AI",
+              "Integrace přes MCP",
+              "Business intelligence a dashboardy",
+              "Rychlé prototypování",
+              "Automatizace workflows",
+              "Datová analýza",
+              "Tvorba artefaktů",
+              "Vývoj s podporou AI"
+            ]
+          }
+        ],
         links: []
       },
       {
-        id: "team",
-        title: "Budování digitálního týmu",
-        context: "Od založení oddělení po jeho předání.",
-        chip: "4 lidé · 8 projektů",
-        body: {
-          context:
-            "Podporovali jsme PR a marketing a prioritizovali požadavky vedení, projektových týmů i zákaznické podpory.",
-          did:
-            "Založil jsem v RAULu digitální oddělení a agilně vedl čtyřčlenný tým pro produkt, data a marketing napříč osmi projekty. Mezi 50 kolegů jsem zavedl Freelo, SmartEmailing a Raynet."
-        },
-        links: []
-      },
-      {
-        id: "partners",
-        title: "Partnerství, která financují produkt",
-        context: "Partnerské aktivace, které spolufinancovaly vývoj.",
-        chip: "5 partnerských aktivací v roce 2026",
-        body: {
-          context: "Partnerské aktivace pomáhaly financovat vývoj produktu.",
-          result:
-            "Věrnostní program s ČSOB, analýzy běhu od Generali Investments, sleva na platební bráně pro držitele karet Mastercard a k tomu projekty s Direct pojišťovnou a index Vinci Construction."
-        },
-        verify: true,
-        links: []
+        id: "ecommerce",
+        name: "E-commerce a SEO",
+        headline: "Jak rozumět produktu ze strany zákazníka",
+        tags: "E-commerce · SEO · Analytika · Growth",
+        paragraphs: [
+          "Než jsem se posunul k vývoji produktu, vedl jsem e-shop na Shoptetu včetně SEO, placené akvizice, analytiky a online komunikace.",
+          "Aktuálně pomáhám rozvíjet Explorer Dog, český e-commerce brand zaměřený na psí pelechy a doplňky.",
+          "Díky přímé práci s e-commerce platformami prakticky chápu, co obchodníci potřebují, kde jim stávající nástroje zbytečně překážejí a jak jim technologie může pomoci růst.",
+          "V RAULu bylo SEO také jedním z cílů mého týmu. V roce 2025 organická návštěvnost napříč weby projektů meziročně vzrostla o 18\u00a0%."
+        ],
+        lists: [
+          {
+            label: "Oblasti zkušeností",
+            items: [
+              "E-commerce a zákaznická zkušenost",
+              "SEO a technické SEO",
+              "Google Analytics a Search Console",
+              "Optimalizace konverzí",
+              "Akvizice a retence zákazníků",
+              "Marketingová automatizace"
+            ]
+          }
+        ],
+        links: [
+          {
+            label: "Explorer Dog",
+            url: "https://www.theexplorerdog.com/"
+          }
+        ]
       },
       {
         id: "sportinart",
-        title: "E-shop a magazín Sport in Art",
-        context: "E-shop a magazín se sportovním uměním.",
-        chip: "Stejný přístup jako u SportID",
-        body: {
-          context: "Sport in Art je platforma pro umění se sportovní tematikou, s výstavami, magazínem a e-shopem.",
-          did: "Produktovou stránku e-shopu jsem vedl stejně jako u SportID, vývoj dodávala agentura Involve."
-        },
-        links: [{ label: "Sport in Art", url: "https://sportin.art/" }]
+        name: "Sport in Art",
+        headline: "E-shop a magazín Sport in Art",
+        tags: "Produkt · E-commerce",
+        paragraphs: [
+          "Sport in Art je platforma pro umění se sportovní tematikou, s výstavami, magazínem a e-shopem.",
+          "Produktovou stránku e-shopu jsem vedl stejně jako u SportID, vývoj dodávala agentura Involve."
+        ],
+        lists: [],
+        links: [
+          {
+            label: "Sport in Art",
+            url: "https://sportin.art/"
+          }
+        ]
+      }
+    ],
+
+    how: [
+      {
+        title: "Nejdřív pochopit problém",
+        text: "Než rozhodnu, co postavit, chci pochopit, proč se má něco změnit. Zpětná vazba zákazníků, data a obchodní požadavky mi pomáhají oddělit skutečné problémy od jednotlivých přání."
       },
+      {
+        title: "Priorizovat podle dopadu",
+        text: "Práce na osmi projektech mě naučila, že priorita nemůže být všechno. Soustředím se na změny s největším potenciálním dopadem a vysvětluji, proč ostatní požadavky musí počkat."
+      },
+      {
+        title: "Úzce spolupracovat s vývojem",
+        text: "Potřeby zákazníků a byznysu převádím do srozumitelných zadání, možná řešení probírám s vývojáři a zůstávám zapojený po celou dobu dodání."
+      },
+      {
+        title: "Zkoušet a zlepšovat",
+        text: "Změny vyhodnocuji pomocí dat, zpětné vazby zákazníků a experimentů. Nasazení funkce není konec procesu."
+      },
+      {
+        title: "Stavět s tím, co je k dispozici",
+        text: "Baví mě práce v malých týmech, kde lidé přebírají odpovědnost, rozhodují se a hledají praktická řešení bez zbytečné složitosti."
+      }
     ],
 
     experience: [
@@ -499,12 +1019,33 @@ window.CONTENT = {
     ],
 
     toolbox: [
-      { group: "AI", tools: ["Claude Code", "ChatGPT", "MCP"] },
-      { group: "Data", tools: ["GA4", "GTM", "Google Search Console", "SQL (pro reporty)"] },
-      { group: "CRM a e-mailing", tools: ["SmartEmailing", "Raynet", "PassMachine"] },
-      { group: "Projekty", tools: ["Freelo", "Asana", "Trello"] },
-      { group: "E-commerce", tools: ["Shoptet"] },
-      { group: "Design", tools: ["Photoshop", "Illustrator", "Adobe XD"] }
+      {
+        group: "AI a prototypování",
+        tools: ["Claude Code", "ChatGPT", "MCP", "Visual Studio Code", "GitHub"]
+      },
+      {
+        group: "Produkt a projektové řízení",
+        tools: ["Freelo", "Asana", "Trello"]
+      },
+      {
+        group: "Data a analytika",
+        tools: [
+          "Google Analytics 4",
+          "Google Tag Manager",
+          "Google Search Console",
+          "SQL (pro reporty)",
+          "Power BI",
+          "Looker Studio"
+        ]
+      },
+      {
+        group: "CRM a automatizace",
+        tools: ["SmartEmailing", "Raynet", "PassMachine"]
+      },
+      {
+        group: "E-commerce",
+        tools: ["Shoptet"]
+      }
     ],
 
     talks: [
@@ -512,16 +1053,30 @@ window.CONTENT = {
         event: "Czech Online Expo 2026",
         venue: "SmartEmailing Stage, Praha",
         date: "únor 2026",
-        title: "Jak jsme navrhli běžecký zážitek od inboxu až po cílovou pásku",
-        note: "Zákaznická cesta Běhej lesy."
+        title: "Od inboxu k cílové pásce: jak jsme navrhli zákaznickou cestu závodníka",
+        text: "Prezentace o tom, jak CRM, automatizace, zákaznická data a komunikace mohou společně vytvářet lepší zákaznickou zkušenost na sportovních akcích."
       },
       {
         event: "Freelo",
         venue: "Veřejný online workshop",
         date: "2026",
-        title: "Jak zavést nový projektový nástroj a uspět",
-        note: ""
+        title: "Jak zavést nový nástroj pro řízení projektů a uspět",
+        text: "Praktické zkušenosti se zaváděním nástroje pro řízení projektů napříč firmou, změnou zavedených procesů a pomocí týmům přijmout nový způsob práce."
       }
-    ]
+    ],
+
+    about: [
+      "Moje cesta k produktu nebyla přímočará. Vystudoval jsem sportovní management, přešel do e-commerce a marketingu a postupně se dostal blíž k technologii a vývoji produktu.",
+      "Na boulderu mě baví hledat cestu, která na první pohled není vidět. V práci je to podobné. Pochopit problém, rozložit ho na jednotlivé kroky a najít řešení, které funguje.",
+      "Rád pracuji s daty, zkouším nápady a vidím, jak se rozhodnutí propisují do skutečných výsledků.",
+      "Po čtyřech letech budování týmu a práce na více projektech se chci hlouběji věnovat vývoji produktu, rozumět jeho uživatelům a být blíž technologii."
+    ],
+
+    contact: {
+      heading: "Ozvěte se",
+      text: "Zajímají mě produktové role, ve kterých můžu úzce spolupracovat s vývojem, rozumět problémům zákazníků, rozhodovat podle dat a vidět, jak se z nápadů stávají fungující produkty.",
+      location: "Působím v Praze.",
+      github: "https://github.com/riedljakub-lab"
+    }
   }
 };
