@@ -156,10 +156,10 @@ window.CONTENT = {
         id: "ai",
         title: "AI and MCP in daily work",
         context: "Business tools connected to Claude.",
-        chip: "3 tools on MCP",
+        chip: "Several tools on MCP",
         body: {
           did:
-            "I use Claude Code and ChatGPT for research, specs, workflows, data analysis, artifact creation and prototyping. I connected SmartEmailing, Freelo and Raynet to Claude through MCP.",
+            "I use Claude Code and ChatGPT for research, specs, workflows, data analysis, artifact creation and prototyping. I connected SmartEmailing, Freelo, Raynet, GA4 and Search Console to Claude through MCP for workflows and data.",
           result: "Dashboards for management, projects and PR, built on top of those connections."
         },
         links: []
@@ -173,9 +173,7 @@ window.CONTENT = {
           context:
             "We supported PR and marketing and prioritised requests from management, project teams and customer support.",
           did:
-            "I founded RAUL's digital department and led a four-person team for product, data and marketing across eight projects, in an agile way. I introduced Freelo, SmartEmailing and Raynet across 50 colleagues.",
-          result:
-            "Before leaving I wrote a full handover and a responsibility matrix between the project and digital teams, which management approved. A process without an owner doesn't work."
+            "I founded RAUL's digital department and led a four-person team for product, data and marketing across eight projects, in an agile way. I introduced Freelo, SmartEmailing and Raynet across 50 colleagues."
         },
         links: []
       },
@@ -228,7 +226,7 @@ window.CONTENT = {
           "Grew organic traffic 18% year on year across all websites (599,891 sessions).",
           "Built a paid B2B product for corporate challenges on Strava data with one developer (Metrostav, Grant Thornton, Czech Paralympic Committee).",
           "Founded and led a four-person team for product, data and marketing across eight projects.",
-          "Connected SmartEmailing, Freelo and Raynet to Claude through MCP. Dashboards for management, projects and PR."
+          "Connected SmartEmailing, Freelo, Raynet, GA4 and Search Console to Claude through MCP. Dashboards for management, projects and PR."
         ]
       },
       {
@@ -267,17 +265,14 @@ window.CONTENT = {
         venue: "SmartEmailing Stage, Prague",
         date: "February 2026",
         title: "How we designed the running experience from the inbox to the finish line",
-        note: "The Běhej lesy customer journey.",
-        url: "https://pvaexpo.cz/en/event/426"
+        note: "The Běhej lesy customer journey."
       },
       {
         event: "Freelo",
         venue: "Public online workshop",
         date: "2026",
         title: "How to introduce a new project tool and succeed",
-        note: "",
-        url: "https://www.freelo.io",
-        verify: true
+        note: ""
       }
     ],
 
@@ -434,10 +429,10 @@ window.CONTENT = {
         id: "ai",
         title: "AI a MCP v každodenní práci",
         context: "Firemní nástroje napojené na Claude.",
-        chip: "3 nástroje přes MCP",
+        chip: "Několik nástrojů přes MCP",
         body: {
           did:
-            "Claude Code a ChatGPT používám na research, zadání, workflows, datovou analýzu, tvorbu artefaktů a prototypování. SmartEmailing, Freelo a Raynet jsem přes MCP napojil na Claude.",
+            "Claude Code a ChatGPT používám na research, zadání, workflows, datovou analýzu, tvorbu artefaktů a prototypování. SmartEmailing, Freelo, Raynet, GA4 a Search Console jsem přes MCP napojil na Claude pro workflows a data.",
           result: "Dashboardy pro management, projekty a PR postavené nad těmito napojeními."
         },
         links: []
@@ -451,9 +446,7 @@ window.CONTENT = {
           context:
             "Podporovali jsme PR a marketing a prioritizovali požadavky vedení, projektových týmů i zákaznické podpory.",
           did:
-            "Založil jsem v RAULu digitální oddělení a agilně vedl čtyřčlenný tým pro produkt, data a marketing napříč osmi projekty. Mezi 50 kolegů jsem zavedl Freelo, SmartEmailing a Raynet.",
-          result:
-            "Před odchodem jsem sepsal kompletní předávací protokol a matici odpovědností mezi projektovým a digitálním týmem, kterou schválilo vedení. Proces bez vlastníka nefunguje."
+            "Založil jsem v RAULu digitální oddělení a agilně vedl čtyřčlenný tým pro produkt, data a marketing napříč osmi projekty. Mezi 50 kolegů jsem zavedl Freelo, SmartEmailing a Raynet."
         },
         links: []
       },
@@ -505,7 +498,7 @@ window.CONTENT = {
           "Zvýšení organické návštěvnosti o 18 % meziročně na všech webech (dohromady 599 891 sessions).",
           "Vybudování placeného B2B produktu pro firemní výzvy nad daty ze Stravy s jedním vývojářem (Metrostav, Grant Thornton, Český paralympijský výbor).",
           "Založení a agilní vedení čtyřčlenného týmu pro produkt, data a marketing napříč osmi projekty.",
-          "Napojení SmartEmailingu, Freela a Raynetu na Claude přes MCP. Dashboardy pro management, projekty a PR."
+          "Napojení SmartEmailingu, Freela, Raynetu, GA4 a Search Console na Claude přes MCP. Dashboardy pro management, projekty a PR."
         ]
       },
       {
@@ -544,17 +537,14 @@ window.CONTENT = {
         venue: "SmartEmailing Stage, Praha",
         date: "únor 2026",
         title: "Jak jsme navrhli běžecký zážitek od inboxu až po cílovou pásku",
-        note: "Zákaznická cesta Běhej lesy.",
-        url: "https://pvaexpo.cz/en/event/426"
+        note: "Zákaznická cesta Běhej lesy."
       },
       {
         event: "Freelo",
         venue: "Veřejný online workshop",
         date: "2026",
         title: "Jak zavést nový projektový nástroj a uspět",
-        note: "",
-        url: "https://www.freelo.io",
-        verify: true
+        note: ""
       }
     ],
 

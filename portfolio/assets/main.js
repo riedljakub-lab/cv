@@ -78,12 +78,16 @@
 
   /* ---------- sections ---------- */
 
+  var ICON_MAIL = '<svg class="tile-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7.5l8 5.8 8-5.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_LINKEDIN = '<svg class="tile-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.5V16M8 7.8v.2M11.5 16v-5.5M11.5 13c0-1.6 1-2.5 2.3-2.5s2.2.9 2.2 2.5v3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
   function hero(c) {
     var p = c.person;
     var name = p.name.split(" ").map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ");
     return (
       '<section class="hero" aria-labelledby="hero-name"><div class="wrap bento">' +
-      '<div class="tile tile-intro">' +
+      '<div class="tile tile-main">' +
+      '<div class="main-top">' +
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
@@ -91,18 +95,21 @@
       '<a class="btn btn-primary" data-cv href="' + esc(c.meta.cv) + '" type="application/pdf">' + esc(c.ui.cv.download) + "</a>" +
       '<a class="btn btn-ghost" href="#contact">' + esc(c.ui.hero.contact) + "</a>" +
       "</div></div>" +
+      '<div class="main-looking">' +
+      '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
+      "<p>" + esc(c.hero.looking) + "</p></div>" +
+      "</div>" +
+      '<div class="bento-side">' +
       '<div class="tile tile-photo">' +
       '<img src="assets/photo.jpg" width="800" height="1000" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div>" +
-      '<div class="tile tile-looking">' +
-      '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
-      "<p>" + esc(c.hero.looking) + "</p></div>" +
-      '<div class="tile-stack">' +
-      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '">' +
-      '<span class="label">' + esc(c.ui.contact.email) + '</span><span class="tile-arrow" aria-hidden="true">↗</span>' +
+      '<a class="tile tile-link" href="mailto:' + esc(p.email) + '">' + ICON_MAIL +
+      '<span class="sr-only">' + esc(c.ui.contact.email) + ': </span>' +
+      '<span class="tile-arrow" aria-hidden="true">↗</span>' +
       '<span class="tile-value">' + esc(p.email) + "</span></a>" +
-      '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' +
-      '<span class="label">' + esc(c.ui.contact.linkedin) + '</span><span class="tile-arrow" aria-hidden="true">↗</span>' +
+      '<a class="tile tile-link" href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + ICON_LINKEDIN +
+      '<span class="sr-only">' + esc(c.ui.contact.linkedin) + ': </span>' +
+      '<span class="tile-arrow" aria-hidden="true">↗</span>' +
       '<span class="tile-value">riedl-jakub<span class="sr-only"> (' + esc(c.ui.newTab) + ")</span></span></a>" +
       "</div>" +
       "</div></section>"
@@ -199,11 +206,10 @@
       c.talks
         .map(function (t) {
           return (
-            '<li class="case">' + verify(t) +
+            '<li class="case">' +
             '<h3 class="case-title">' + esc(t.title) + "</h3>" +
             '<p class="case-context"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + (t.note ? ". " + esc(t.note) : "") + "</p>" +
             '<p class="chip-result">' + esc(t.date) + "</p>" +
-            '<ul class="case-links"><li>' + ext(c, t.url, t.event) + "</li></ul>" +
             "</li>"
           );
         })
