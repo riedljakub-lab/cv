@@ -21,6 +21,17 @@
       .replace(/"/g, "&quot;");
   }
 
+  // Body text. In Czech, a one-letter word (v, s, k, o, u, a, i, z) must not end a line.
+  function tx(c, str) {
+    var out = esc(str);
+    if (c.meta.lang === "cs") {
+      var re = /(^|[\s(])([vVsSzZkKoOuUaAiI])\s+(?=\S)/g;
+      out = out.replace(re, "$1$2\u00a0").replace(re, "$1$2\u00a0");
+    }
+    // keep "e-mail", "e-shop", "e-commerce" and their Czech forms on one line
+    return out.replace(/(^|[\s(])(e-[\w\u00C0-\u017F]+)/gi, '$1<span class="nb">$2</span>');
+  }
+
   function get(obj, path) {
     return path.split(".").reduce(function (o, k) {
       return o == null ? undefined : o[k];
@@ -91,11 +102,11 @@
       '<p class="eyebrow label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(p.location) + "</p>" +
       '<h1 id="hero-name" class="name">' + name + "</h1>" +
       '<p class="tagline">' + esc(c.hero.tagline) + "</p>" +
-      '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
+      '<p class="intro">' + c.hero.intro.map(function (t) { return tx(c, t); }).join(" ") + "</p>" +
       "</div>" +
       '<div class="tile tile-looking">' +
       '<h2 id="looking-h" class="label tile-label"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(c.ui.sec.looking) + "</h2>" +
-      "<p>" + esc(c.hero.looking) + "</p></div>" +
+      "<p>" + tx(c, c.hero.looking) + "</p></div>" +
       "</div>" +
       '<div class="bento-right">' +
       '<div class="tile tile-photo">' +
@@ -114,19 +125,34 @@
     );
   }
 
+  function resultList(c, l) {
+    var metrics = l.items.filter(function (x) { return typeof x === "object"; });
+    var rest = l.items.filter(function (x) { return typeof x === "string"; });
+    var m = metrics.length
+      ? '<ul class="metrics">' +
+        metrics.map(function (x) {
+          return '<li class="metric"><span class="metric-num">' + arrows(c, esc(x.metric)) + '</span><span class="metric-text">' + tx(c, x.text) + "</span></li>";
+        }).join("") + "</ul>"
+      : "";
+    var r = rest.length
+      ? '<ul class="plist-items' + (metrics.length ? " plist-rest" : "") + '">' + rest.map(function (x) { return "<li>" + tx(c, x) + "</li>"; }).join("") + "</ul>"
+      : "";
+    return m + r;
+  }
+
   function project(c, w) {
     var lists = (w.lists || [])
       .map(function (l, i) {
-        return (
-          '<div class="plist' + (i === 1 ? " plist-results" : "") + '"><h4 class="label">' + esc(l.label) + "</h4><ul>" +
-          l.items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
-          "</ul></div>"
-        );
+        var isResults = i === 1;
+        var body = isResults
+          ? resultList(c, l)
+          : '<ul class="plist-items">' + l.items.map(function (x) { return "<li>" + tx(c, typeof x === "string" ? x : x.text) + "</li>"; }).join("") + "</ul>";
+        return '<div class="plist' + (isResults ? " plist-results" : "") + '"><h4 class="label">' + esc(l.label) + "</h4>" + body + "</div>";
       })
       .join("");
     var subs = (w.subs || []).length
       ? '<div class="subs">' +
-        w.subs.map(function (x) { return '<div class="sub"><h4 class="sub-title">' + esc(x.title) + "</h4><p>" + esc(x.text) + "</p></div>"; }).join("") +
+        w.subs.map(function (x) { return '<div class="sub"><h4 class="sub-title">' + esc(x.title) + "</h4><p>" + tx(c, x.text) + "</p></div>"; }).join("") +
         "</div>"
       : "";
     var links = (w.links || []).length
@@ -135,12 +161,12 @@
         "</ul>"
       : "";
     return (
-      '<article class="project reveal" id="case-' + esc(w.id) + '">' + verify(w) +
+      '<article class="project reveal' + (w.featured ? " project--featured" : "") + '" id="case-' + esc(w.id) + '">' + verify(w) +
       '<div class="project-main">' +
       '<p class="label project-name"><span class="eyebrow-dot" aria-hidden="true"></span>' + esc(w.name) + "</p>" +
       '<h3 class="project-headline">' + esc(w.headline) + "</h3>" +
       '<p class="project-tags">' + esc(w.tags) + "</p>" +
-      w.paragraphs.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
+      w.paragraphs.map(function (t) { return '<p class="project-p">' + tx(c, t) + "</p>"; }).join("") +
       subs + links +
       "</div>" +
       (lists ? '<div class="project-side">' + lists + "</div>" : "") +
@@ -175,7 +201,7 @@
             '<div class="tl-body">' +
             '<h3 class="tl-org">' + esc(e.org) + (e.orgNote ? ' <span class="tl-note">' + esc(e.orgNote) + "</span>" : "") + "</h3>" +
             roles +
-            '<ul class="tl-lines">' + e.lines.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ul>" +
+            '<ul class="tl-lines">' + e.lines.map(function (l) { return "<li>" + tx(c, l) + "</li>"; }).join("") + "</ul>" +
             "</div></li>"
           );
         })
@@ -210,7 +236,7 @@
             '<p class="chip-result">' + esc(t.date) + "</p>" +
             '<h3 class="case-title">' + esc(t.title) + "</h3>" +
             '<p class="case-context"><strong>' + esc(t.event) + "</strong> · " + esc(t.venue) + "</p>" +
-            '<p class="case-desc">' + esc(t.text) + "</p>" +
+            '<p class="case-desc">' + tx(c, t.text) + "</p>" +
             "</li>"
           );
         })

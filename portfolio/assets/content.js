@@ -96,6 +96,7 @@ window.CONTENT = {
     work: [
       {
         id: "sportid",
+        featured: true,
         name: "SportID",
         headline: "Making race registration simpler",
         tags: "Product management · UX · CRM · Growth",
@@ -120,8 +121,8 @@ window.CONTENT = {
           {
             label: "Key results",
             items: [
-              "Registration reduced from 13 steps to 4",
-              "Contribution to 28% year-on-year revenue growth",
+              { metric: "13 → 4", text: "Registration reduced from 13 steps to 4" },
+              { metric: "+28%", text: "Contribution to 28% year-on-year revenue growth" },
               "Higher customer retention",
               "Lower promotion costs"
             ]
@@ -155,6 +156,7 @@ window.CONTENT = {
       },
       {
         id: "raulplus",
+        featured: true,
         name: "RAUL+",
         headline: "From an idea to a paid B2B product",
         tags: "Product development · Gamification · B2B",
@@ -180,7 +182,7 @@ window.CONTENT = {
             items: [
               "Product developed from concept to commercial use",
               "Multiple paying B2B clients",
-              "400 employees participating in a single company challenge",
+              { metric: "400", text: "400 employees participating in a single company challenge" },
               "Product delivered with one developer"
             ]
           }
@@ -219,7 +221,7 @@ window.CONTENT = {
             items: [
               "Higher customer retention",
               "Reduced dependence on paid acquisition",
-              "Contribution to 28% year-on-year revenue growth",
+              { metric: "+28%", text: "Contribution to 28% year-on-year revenue growth" },
               "Connected customer experience across multiple channels"
             ]
           }
@@ -345,7 +347,7 @@ window.CONTENT = {
           "Before moving into product development, I managed an e-commerce business on Shoptet, covering SEO, paid acquisition, analytics and online communication.",
           "I'm currently helping develop Explorer Dog, a Czech e-commerce brand focused on dog beds and accessories.",
           "Working directly with e-commerce platforms gives me a practical understanding of what merchants need, where existing tools create unnecessary friction and how technology can help them grow.",
-          "At RAUL, organic traffic was also one of my team's KPIs. In 2025, organic traffic across project websites increased by 18% year on year."
+          "At RAUL, organic traffic was also one of my team's KPIs."
         ],
         lists: [
           {
@@ -357,6 +359,12 @@ window.CONTENT = {
               "Conversion optimisation",
               "Customer acquisition and retention",
               "Marketing automation"
+            ]
+          },
+          {
+            label: "Key results",
+            items: [
+              { metric: "+18%", text: "In 2025, organic traffic across project websites increased by 18% year on year." }
             ]
           }
         ],
@@ -568,6 +576,7 @@ window.CONTENT = {
     work: [
       {
         id: "sportid",
+        featured: true,
         name: "SportID",
         headline: "Jak zjednodušit registraci na závod",
         tags: "Produktový management · UX · CRM · Growth",
@@ -592,8 +601,8 @@ window.CONTENT = {
           {
             label: "Klíčové výsledky",
             items: [
-              "Registrace zkrácena ze 13 kroků na 4",
-              "Přispění k meziročnímu růstu tržeb o 28\u00a0%",
+              { metric: "13 → 4", text: "Registrace zkrácena ze 13 kroků na 4" },
+              { metric: "+28\u00a0%", text: "Přispění k meziročnímu růstu tržeb o 28\u00a0%" },
               "Vyšší retence zákazníků",
               "Nižší náklady na propagaci"
             ]
@@ -627,6 +636,7 @@ window.CONTENT = {
       },
       {
         id: "raulplus",
+        featured: true,
         name: "RAUL+",
         headline: "Od nápadu k placenému B2B produktu",
         tags: "Vývoj produktu · Gamifikace · B2B",
@@ -652,7 +662,7 @@ window.CONTENT = {
             items: [
               "Produkt dovedený od konceptu ke komerčnímu využití",
               "Několik platících B2B klientů",
-              "400 zaměstnanců v jediné firemní výzvě",
+              { metric: "400", text: "400 zaměstnanců v jediné firemní výzvě" },
               "Produkt dodaný s jedním vývojářem"
             ]
           }
@@ -691,7 +701,7 @@ window.CONTENT = {
             items: [
               "Vyšší retence zákazníků",
               "Nižší závislost na placené akvizici",
-              "Přispění k meziročnímu růstu tržeb o 28\u00a0%",
+              { metric: "+28\u00a0%", text: "Přispění k meziročnímu růstu tržeb o 28\u00a0%" },
               "Propojená zákaznická zkušenost napříč kanály"
             ]
           }
@@ -817,7 +827,7 @@ window.CONTENT = {
           "Než jsem se posunul k vývoji produktu, vedl jsem e-shop na Shoptetu včetně SEO, placené akvizice, analytiky a online komunikace.",
           "Aktuálně pomáhám rozvíjet Explorer Dog, český e-commerce brand zaměřený na psí pelechy a doplňky.",
           "Díky přímé práci s e-commerce platformami prakticky chápu, co obchodníci potřebují, kde jim stávající nástroje zbytečně překážejí a jak jim technologie může pomoci růst.",
-          "V RAULu bylo SEO také jedním z cílů mého týmu. V roce 2025 organická návštěvnost napříč weby projektů meziročně vzrostla o 18\u00a0%."
+          "V RAULu bylo SEO také jedním z cílů mého týmu."
         ],
         lists: [
           {
@@ -829,6 +839,12 @@ window.CONTENT = {
               "Optimalizace konverzí",
               "Akvizice a retence zákazníků",
               "Marketingová automatizace"
+            ]
+          },
+          {
+            label: "Klíčové výsledky",
+            items: [
+              { metric: "+18\u00a0%", text: "V roce 2025 organická návštěvnost napříč weby projektů meziročně vzrostla o 18\u00a0%." }
             ]
           }
         ],
