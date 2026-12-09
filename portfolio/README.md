@@ -39,7 +39,7 @@ tools/              optional helper scripts (Node 18+)
 
 Tips:
 
-- **Removing things:** delete a whole object from both languages, for example one case study from `work`. To drop the "At a glance" strip, empty `glance` in both languages (`glance: []`) and delete `glance,` from the list in `renderMain` in `main.js`.
+- **Removing things:** delete a whole object from both languages, for example one case study from `work`.
 - **Czech numbers:** put a non-breaking space between a number and `%`, and in thousands. In `content.js` write it as `\u00a0`, for example `"+28\u00a0%"` or `"1\u00a0800"`. The "At a glance" numbers format themselves.
 - **Fact flags:** `verify: true` on an item adds an `<!-- VERIFY -->` comment in the HTML. Remove the flag once you've checked the fact.
 - **Last updated:** change `meta.updated` (format `YYYY-MM`) in both languages.

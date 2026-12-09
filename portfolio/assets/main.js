@@ -83,9 +83,7 @@
     return (
       '<section class="hero" aria-labelledby="hero-name"><div class="wrap hero-grid">' +
       '<div class="hero-text">' +
-      '<p class="status"><span class="status-dot" aria-hidden="true"></span>' + esc(p.status) + "</p>" +
       '<h1 id="hero-name" class="name">' + esc(p.name) + "</h1>" +
-      '<p class="role-line"><span class="pill">' + esc(p.role) + '</span> <span class="focus">' + esc(p.focus) + "</span></p>" +
       '<p class="intro">' + c.hero.intro.map(esc).join(" ") + "</p>" +
       '<p class="meta-line"><span class="label">' + esc(p.location) + "</span></p>" +
       '<div class="actions">' +
@@ -97,20 +95,6 @@
       '<img src="assets/photo.jpg" width="720" height="720" alt="' + esc(c.ui.hero.photoAlt) + '" fetchpriority="high" decoding="async" onerror="this.remove()">' +
       "</div></div>" +
       "</div></section>"
-    );
-  }
-
-  function glance(c) {
-    return (
-      '<section class="glance reveal" aria-labelledby="glance-h"><div class="wrap">' +
-      '<h2 id="glance-h" class="sr-only">' + esc(c.ui.sec.glance) + "</h2>" +
-      '<ul class="glance-list">' +
-      c.glance
-        .map(function (g) {
-          return '<li><span class="num">' + arrows(c, esc(formatValue(c, g.value))) + '</span><span class="num-label">' + esc(g.label) + "</span></li>";
-        })
-        .join("") +
-      "</ul></div></section>"
     );
   }
 
@@ -142,12 +126,7 @@
       '<h3 class="case-title">' + esc(w.title) + "</h3>" +
       '<p class="case-context">' + esc(w.context) + "</p>" +
       '<p class="chip-result">' + arrows(c, esc(w.chip)) + "</p>" +
-      '<details class="case-details"><summary>' +
-      '<span class="more">' + esc(c.ui.card.more) + '</span><span class="less">' + esc(c.ui.card.less) + "</span>" +
-      '<span class="sr-only">: ' + esc(w.title) + "</span>" +
-      '<svg class="chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>' +
-      "</summary>" +
-      '<div class="case-body">' + parts + "</div></details>" +
+      '<div class="case-body">' + parts + "</div>" +
       links +
       "</li>"
     );
@@ -284,7 +263,7 @@
   }
 
   function renderMain(c) {
-    return [hero, glance, about, work, experience, how, toolbox, talks, education, langs, contact]
+    return [hero, about, work, experience, how, toolbox, talks, education, langs, contact]
       .map(function (fn) { return fn(c); })
       .join("\n");
   }
@@ -481,17 +460,6 @@
     doc.body.removeChild(ta);
     return ok;
   }
-
-  /* print: open every case study so the printout is complete */
-  var reopened = [];
-  root.addEventListener("beforeprint", function () {
-    reopened = [].filter.call(main.querySelectorAll("details"), function (d) { return !d.open; });
-    reopened.forEach(function (d) { d.open = true; });
-  });
-  root.addEventListener("afterprint", function () {
-    reopened.forEach(function (d) { d.open = false; });
-    reopened = [];
-  });
 
   render(initialLang());
   html.classList.remove("lang-pending");

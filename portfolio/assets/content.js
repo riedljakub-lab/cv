@@ -88,15 +88,6 @@ window.CONTENT = {
       ]
     },
 
-    glance: [
-      { value: { from: 13, to: 4 }, label: "steps to register for a race" },
-      { value: { sign: "+", n: 28, pct: true }, label: "year-on-year revenue in 2025, which CRM and retention work contributed to" },
-      { value: { sign: "+", n: 18, pct: true }, label: "organic traffic in 2025 across all websites" },
-      { value: { sign: "+", n: 1800 }, label: "runners registered again, year on year" },
-      { value: { n: 400 }, label: "employees in the first B2B challenge (Metrostav)" },
-      { value: { n: 4, of: 8 }, label: "person team I founded, across 8 projects" }
-    ],
-
     about: {
       heading: "About",
       text:
@@ -166,18 +157,6 @@ window.CONTENT = {
         },
         verify: true,
         links: [{ label: "Para(re)start", url: "https://paralympic.cz/pararestart/" }]
-      },
-      {
-        id: "seo",
-        title: "SEO as a team KPI",
-        context: "Organic growth across all event websites.",
-        chip: "+18% organic traffic",
-        body: {
-          context: "In 2025 SEO became one of my team's goals.",
-          result:
-            "Organic traffic grew 18% year on year across all our websites, to 599,891 sessions in total. Every single site grew."
-        },
-        links: []
       },
       {
         id: "ai",
@@ -436,15 +415,6 @@ window.CONTENT = {
       ]
     },
 
-    glance: [
-      { value: { from: 13, to: 4 }, label: "kroků k registraci na závod" },
-      { value: { sign: "+", n: 28, pct: true }, label: "meziroční růst tržeb v roce 2025, ke kterému přispěla práce s CRM a retencí" },
-      { value: { sign: "+", n: 18, pct: true }, label: "organické návštěvnosti v roce 2025 na všech webech" },
-      { value: { sign: "+", n: 1800 }, label: "závodníků se meziročně znovu přihlásilo" },
-      { value: { n: 400 }, label: "zaměstnanců v první B2B výzvě (Metrostav)" },
-      { value: { n: 4, of: 8 }, label: "členný tým, který jsem založil, napříč 8 projekty" }
-    ],
-
     about: {
       heading: "O mně",
       text:
@@ -514,18 +484,6 @@ window.CONTENT = {
         },
         verify: true,
         links: [{ label: "Para(re)start", url: "https://paralympic.cz/pararestart/" }]
-      },
-      {
-        id: "seo",
-        title: "SEO jako cíl týmu",
-        context: "Organický růst na všech webech závodů.",
-        chip: "+18 % organické návštěvnosti",
-        body: {
-          context: "V roce 2025 bylo SEO jedním z cílů mého týmu.",
-          result:
-            "Organická návštěvnost meziročně vzrostla o 18 % na všech webech, dohromady na 599 891 sessions. Rostl každý web bez výjimky."
-        },
-        links: []
       },
       {
         id: "ai",
