@@ -63,7 +63,6 @@ window.CONTENT = {
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
-        github: "GitHub",
       linkedinNew: "LinkedIn (opens in a new tab)"
       },
       newTab: "opens in a new tab",
@@ -90,7 +89,7 @@ window.CONTENT = {
         "Four years of building digital products, improving customer journeys and leading a team across eight sports projects.",
         "Now looking to get closer to product development, data and technology."
       ],
-      looking: "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work. If it helps, I can start right away."
+      looking: "For four years I worked on eight projects at once. Now I'm looking for one product I can give my full attention to, where I can see how my decisions show up in the numbers. I like making things better, and I work best with people who deliver and want to see the result of their work."
     },
 
     work: [
@@ -485,8 +484,7 @@ window.CONTENT = {
     contact: {
       heading: "Let's talk",
       text: "I'm interested in product roles where I can work closely with development, understand customer problems, make decisions based on data and see ideas turn into working products.",
-      location: "Based in Prague, Czech Republic.",
-      github: "https://github.com/riedljakub-lab"
+      location: "Based in Prague, Czech Republic."
     }
   },
 
@@ -543,7 +541,6 @@ window.CONTENT = {
       contact: {
         email: "E-mail",
         linkedin: "LinkedIn",
-        github: "GitHub",
       linkedinNew: "LinkedIn (otevře se v novém panelu)"
       },
       newTab: "otevře se v novém panelu",
@@ -570,7 +567,7 @@ window.CONTENT = {
         "Čtyři roky jsem budoval digitální produkty, zlepšoval zákaznickou cestu a vedl tým napříč osmi sportovními projekty.",
         "Teď se chci víc přiblížit vývoji produktu, datům a technologiím."
       ],
-      looking: "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce. A kdyby se to hodilo, můžu začít hned."
+      looking: "Čtyři roky jsem souběžně řešil osm projektů. Teď hledám jeden produkt, kterému můžu dát plnou pozornost a u kterého uvidím, jak se moje rozhodnutí propisují do čísel. Baví mě věci zlepšovat a nejlépe se mi pracuje s lidmi, kteří umí dodat a chtějí vidět výsledek své práce."
     },
 
     work: [
@@ -965,8 +962,7 @@ window.CONTENT = {
     contact: {
       heading: "Ozvěte se",
       text: "Zajímají mě produktové role, ve kterých můžu úzce spolupracovat s vývojem, rozumět problémům zákazníků, rozhodovat podle dat a vidět, jak se z nápadů stávají fungující produkty.",
-      location: "Působím v Praze.",
-      github: "https://github.com/riedljakub-lab"
+      location: "Působím v Praze."
     }
   }
 };

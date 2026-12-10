@@ -266,7 +266,6 @@
       '<p class="label contact-place">' + esc(c.contact.location) + "</p>" +
       '<ul class="contact-links">' +
       "<li>" + ext(c, p.linkedin, c.ui.contact.linkedin, "btn btn-ghost") + "</li>" +
-      "<li>" + ext(c, c.contact.github, c.ui.contact.github, "btn btn-ghost") + "<!-- VERIFY --></li>" +
       '<li><a class="btn btn-ghost" href="mailto:' + esc(p.email) + '">' + esc(c.ui.contact.email) + "</a></li>" +
       "</ul></div></div></section>"
     );
