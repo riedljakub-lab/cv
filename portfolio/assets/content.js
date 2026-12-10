@@ -274,7 +274,10 @@ window.CONTENT = {
             ]
           }
         ],
-        links: [{ label: "GICEE analysis", url: "https://sportid.online/result-analysis/2026-11619-KL12" }]
+        links: [
+          { label: "ČSOB wallet", url: "https://pass.passmachine.eu/?pass=69cbd2096517b7dc150917cea008c9f9495f084bfbe42321868d0e6bh" },
+          { label: "GICEE analysis", url: "https://sportid.online/result-analysis/2026-11619-KL12" }
+        ]
       },
       {
         id: "tools",
@@ -758,7 +761,10 @@ window.CONTENT = {
             ]
           }
         ],
-        links: [{ label: "GICEE analýza", url: "https://sportid.online/result-analysis/2026-11619-KL12" }]
+        links: [
+          { label: "ČSOB wallet", url: "https://pass.passmachine.eu/?pass=69cbd2096517b7dc150917cea008c9f9495f084bfbe42321868d0e6bh" },
+          { label: "GICEE analýza", url: "https://sportid.online/result-analysis/2026-11619-KL12" }
+        ]
       },
       {
         id: "tools",
