@@ -239,7 +239,8 @@ window.CONTENT = {
           {
             label: "Běhej lesy",
             url: "https://behejlesy.cz"
-          }
+          },
+          { label: "PassMachine case study", url: "https://blog.passmachine.eu/cz/clanek/jak-raul-zrychlil-odbaveni-zavodniku-a-zjednodusil-komunikaci/" }
         ]
       },
       {
@@ -730,7 +731,8 @@ window.CONTENT = {
           {
             label: "Běhej lesy",
             url: "https://behejlesy.cz"
-          }
+          },
+          { label: "Případová studie PassMachine", url: "https://blog.passmachine.eu/cz/clanek/jak-raul-zrychlil-odbaveni-zavodniku-a-zjednodusil-komunikaci/" }
         ]
       },
       {
