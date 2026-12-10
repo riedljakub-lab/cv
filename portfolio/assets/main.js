@@ -160,6 +160,11 @@
         w.links.map(function (l) { return "<li>" + ext(c, l.url, l.label) + verify(l) + "</li>"; }).join("") +
         "</ul>"
       : "";
+    var figure = w.figure
+      ? '<figure class="project-figure"><a href="' + esc(w.figure.src) + '" target="_blank" rel="noopener">' +
+        '<img src="' + esc(w.figure.src) + '" width="' + w.figure.width + '" height="' + w.figure.height + '" alt="' + esc(w.figure.alt) + '" loading="lazy" decoding="async">' +
+        "</a></figure>"
+      : "";
     return (
       '<article class="project reveal' + (w.featured ? " project--featured" : "") + '" id="case-' + esc(w.id) + '">' + verify(w) +
       '<div class="project-main">' +
@@ -170,6 +175,7 @@
       subs + links +
       "</div>" +
       (lists ? '<div class="project-side">' + lists + "</div>" : "") +
+      figure +
       "</article>"
     );
   }

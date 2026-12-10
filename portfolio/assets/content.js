@@ -198,6 +198,12 @@ window.CONTENT = {
         name: "CRM & Customer Journey",
         headline: "Building a customer journey beyond checkout",
         tags: "CRM · Automation · Retention · Loyalty",
+        figure: {
+          src: "assets/journey.webp",
+          width: 1672,
+          height: 941,
+          alt: "Customer journey diagram: registration, pre-race communication, the race and post-race communication. The original solution and the new solution are marked."
+        },
         paragraphs: [
           "Race registration is only the beginning of the customer journey.",
           "Over four years, we connected email, SMS, mobile apps, race results, digital cards and loyalty programmes into an experience that extended beyond the event itself.",
@@ -676,6 +682,12 @@ window.CONTENT = {
         name: "CRM a zákaznická cesta",
         headline: "Zákaznická cesta, která nekončí u platby",
         tags: "CRM · Automatizace · Retence · Věrnost",
+        figure: {
+          src: "assets/journey.webp",
+          width: 1672,
+          height: 941,
+          alt: "Diagram zákaznické cesty: registrace, předzávodní komunikace, závod a pozávodní komunikace. Původní a nové řešení jsou označena."
+        },
         paragraphs: [
           "Registrace na závod je teprve začátek zákaznické cesty.",
           "Za čtyři roky jsme propojili e-mail, SMS, mobilní aplikace, výsledky závodů, digitální karty a věrnostní programy do zážitku, který přesahuje samotnou akci.",
