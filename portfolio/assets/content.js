@@ -239,7 +239,9 @@ window.CONTENT = {
           {
             label: "Běhej lesy",
             url: "https://behejlesy.cz"
-          }
+          },
+          { label: "SmartEmailing case study: Běhej lesy", url: "https://www.smartemailing.cz/behej-lesy-pripadova-studie/" },
+          { label: "SmartEmailing case study: Road Classics", url: "https://www.smartemailing.cz/road-classics-pripadova-studie/" }
         ]
       },
       {
@@ -316,7 +318,7 @@ window.CONTENT = {
             ]
           }
         ],
-        links: []
+        links: [{ label: "Freelo case study", url: "https://www.freelo.io/cs/pripadove-studie/raul" }]
       },
       {
         id: "ai",
@@ -726,7 +728,9 @@ window.CONTENT = {
           {
             label: "Běhej lesy",
             url: "https://behejlesy.cz"
-          }
+          },
+          { label: "Případová studie SmartEmailing: Běhej lesy", url: "https://www.smartemailing.cz/behej-lesy-pripadova-studie/" },
+          { label: "Případová studie SmartEmailing: Road Classics", url: "https://www.smartemailing.cz/road-classics-pripadova-studie/" }
         ]
       },
       {
@@ -803,7 +807,7 @@ window.CONTENT = {
             ]
           }
         ],
-        links: []
+        links: [{ label: "Případová studie Freelo", url: "https://www.freelo.io/cs/pripadove-studie/raul" }]
       },
       {
         id: "ai",
