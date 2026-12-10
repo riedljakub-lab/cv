@@ -199,7 +199,7 @@ window.CONTENT = {
         headline: "Building a customer journey beyond checkout",
         tags: "CRM · Automation · Retention · Loyalty",
         figure: {
-          src: "assets/journey.webp",
+          src: "assets/journey-en.webp",
           width: 1672,
           height: 941,
           alt: "Customer journey diagram: registration, pre-race communication, the race and post-race communication. The original solution and the new solution are marked."
@@ -274,7 +274,7 @@ window.CONTENT = {
             ]
           }
         ],
-        links: []
+        links: [{ label: "GICEE analysis", url: "https://sportid.online/result-analysis/2026-11619-KL12" }]
       },
       {
         id: "tools",
@@ -683,7 +683,7 @@ window.CONTENT = {
         headline: "Zákaznická cesta, která nekončí u platby",
         tags: "CRM · Automatizace · Retence · Věrnost",
         figure: {
-          src: "assets/journey.webp",
+          src: "assets/journey-cs.webp",
           width: 1672,
           height: 941,
           alt: "Diagram zákaznické cesty: registrace, předzávodní komunikace, závod a pozávodní komunikace. Původní a nové řešení jsou označena."
@@ -758,7 +758,7 @@ window.CONTENT = {
             ]
           }
         ],
-        links: []
+        links: [{ label: "GICEE analýza", url: "https://sportid.online/result-analysis/2026-11619-KL12" }]
       },
       {
         id: "tools",
